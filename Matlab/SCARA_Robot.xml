@@ -1,0 +1,1829 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<SimscapeMultibodyImportXML version="2.0" xmlns="urn:mathworks:SimscapeMultibody:import" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<Created by="" on="12/01/26||07:01:55" using="Simscape Multibody Link Version 7.4" from="SolidWorks 34.1.1"/>
+<ModelUnits mass="kilogram" length="millimeter"/>
+<DataUnits mass="kilogram" length="meter"/>
+<RootAssembly name="SCARA_Robot" uid="SCARA_Robot" version="2426">
+<AssemblyFile name="SCARA_Robot.SLDASM" type="SolidWorks Assembly"/>
+<InstanceTree>
+<Instance name="SR_Z_0001_Assy-1" uid="SR_Z_0001_Assy-1" entityUid="SR_Z_0001_Assy" rigid="true">
+<Transform>
+<Rotation>0.13874825479407815 2.5505659887616412e-16 -0.99032768404785976 -3.7450740244092142e-15 1 -2.6714984378086255e-16 0.99032768404785976 3.7459170597740802e-15 0.13874825479407815</Rotation>
+<Translation>0 0.012999999999999998 0</Translation>
+</Transform>
+<Instance name="SR_10_005_GT2_J1_Driven_Pulley_110T-1" uid="SR_10_005_GT2_J1_Driven_Pulley_110T-1" entityUid="SR_10_005_GT2_J1_Driven_Pulley_110T*:*Default">
+<Transform>
+<Rotation>0.99999999999999989 0 0 0 -1 0 0 0 -0.99999999999999989</Rotation>
+<Translation>0 -0.034199999999999994 0</Translation>
+</Transform>
+</Instance>
+<Instance name="sub1-1" uid="sub1-1" grounded="true" entityUid="sub1" rigid="true">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+<Instance name="SR_20_001_Z_Bottom_Plate-1" uid="SR_20_001_Z_Bottom_Plate-1" entityUid="SR_20_001_Z_Bottom_Plate*:*Default">
+<Transform>
+<Rotation>-0.99999999999999989 5.3874342171761833e-16 -6.4948046940571658e-15 4.5871952906381594e-16 1 3.2664132261880095e-16 6.411537967210279e-15 2.5842734164435366e-16 -0.99999999999999989</Rotation>
+<Translation>0 0.0080000000000000071 0</Translation>
+</Transform>
+</Instance>
+<Instance name="SR_10_002_J1_Coupler-1" uid="SR_10_002_J1_Coupler-1" entityUid="SR_10_002_J1_Coupler*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_LIN_Rod_Clamp_D10-1" uid="COTS_LIN_Rod_Clamp_D10-1" entityUid="COTS_LIN_Rod_Clamp_D10*:*Default">
+<Transform>
+<Rotation>0.70710678118654657 -7.9379163203357014e-16 0.70710678118654846 4.905345927642239e-16 1 6.3205629895592419e-16 -0.70710678118654846 -1.0007095813324033e-16 0.70710678118654657</Rotation>
+<Translation>0.034019445395849515 0.018412540309336645 0.033546647393646059</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_FST_Bolt_M4x60-3" uid="COTS_FST_Bolt_M4x60-3" entityUid="COTS_FST_Bolt_M4x60*:*Default">
+<Transform>
+<Rotation>1.0574874309554616e-14 -1 0 0 0 1 -1 -1.0658141036401503e-14 0</Rotation>
+<Translation>0 0.0057999999999999996 0.012499999999999995</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_FST_Bolt_M4x60-4" uid="COTS_FST_Bolt_M4x60-4" entityUid="COTS_FST_Bolt_M4x60*:*Default">
+<Transform>
+<Rotation>1.0574874309554616e-14 -1 0 0 0 1 -1 -1.0658141036401503e-14 0</Rotation>
+<Translation>0 0.0058000000000000274 -0.012499999999999997</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_FST_Lock_Nut_M4-3" uid="COTS_FST_Lock_Nut_M4-3" entityUid="COTS_FST_Lock_Nut_M4*:*Default">
+<Transform>
+<Rotation>-0.54694413860399771 8.7722603624353408e-16 0.83716910433121638 -8.1936367554566721e-16 -1 6.0812536743016681e-16 0.83716910433121638 -2.851213681513228e-16 0.54694413860399793</Rotation>
+<Translation>0 -0.042399999999999993 -0.012499999999999995</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_LIN_Rod_Clamp_D10-7" uid="COTS_LIN_Rod_Clamp_D10-7" entityUid="COTS_LIN_Rod_Clamp_D10*:*Default">
+<Transform>
+<Rotation>0.70710678118654979 6.3181282337317376e-16 -0.70710678118654513 -6.3837823915946541e-16 1 2.5514002453611235e-16 0.70710678118654513 2.7099034036999611e-16 0.70710678118654979</Rotation>
+<Translation>-0.033587572106358536 0.4880000000000001 0.033587572106362033</Translation>
+</Transform>
+</Instance>
+<Instance name="SR_20_002_Z_Top_Plate-1" uid="SR_20_002_Z_Top_Plate-1" entityUid="SR_20_002_Z_Top_Plate*:*Default">
+<Transform>
+<Rotation>-1 -2.7841256919006709e-16 -2.8033131371785203e-15 -2.7841256919007104e-16 1 1.3731607356458853e-15 2.8033131371785203e-15 1.3731607356458861e-15 -1</Rotation>
+<Translation>2.2759572004815713e-15 0.50199999999999989 1.0547118733938987e-15</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_LIN_Rod_D10_L400-3" uid="COTS_LIN_Rod_D10_L400-3" entityUid="COTS_LIN_Rod_D10_L400*:*Default">
+<Transform>
+<Rotation>1.0935696792557792e-14 -8.7722603624353408e-16 1 3.5333534912577763e-16 1 9.5724992889733095e-16 -1 2.8512136815132285e-16 1.099120794378905e-14</Rotation>
+<Translation>0.033587572106361589 0.0020000000000000018 0.033587572106361263</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_LIN_Rod_Clamp_D10-2" uid="COTS_LIN_Rod_Clamp_D10-2" entityUid="COTS_LIN_Rod_Clamp_D10*:*Default">
+<Transform>
+<Rotation>-0.70710678118655201 -7.255776510590985e-16 0.70710678118654313 -6.4040716758956786e-16 1 3.8571458709302081e-16 -0.70710678118654313 -1.8009485078700437e-16 -0.70710678118655201</Rotation>
+<Translation>0.033587572106357419 0.017999999999999964 -0.033587572106363255</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_BRG_608_8x22x7-1" uid="COTS_BRG_608_8x22x7-1" entityUid="COTS_BRG_608_8x22x7*:*Default">
+<Transform>
+<Rotation>-0.3180966967085439 -8.6587388289696753e-16 0.94805827433924783 0 1 1.0134604458493318e-15 -0.94805827433924794 2.9863746472371278e-16 -0.31809669670854385</Rotation>
+<Translation>0 0.011000000000000006 -0.032999999999999995</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_MOT_NEMA17_20mm_Shaft-1" uid="COTS_MOT_NEMA17_20mm_Shaft-1" entityUid="COTS_MOT_NEMA17_20mm_Shaft*:*Default">
+<Transform>
+<Rotation>-1 -3.4416913763379853e-15 2.7841256918997243e-16 -2.7841256918997716e-16 1.4413747166195856e-15 -1 3.4416913763379853e-15 -1 -1.441374716619587e-15</Rotation>
+<Translation>0.0084613756492768356 0.57102614773667459 0.0042290850120532139</Translation>
+</Transform>
+</Instance>
+<Instance name="SR_20_004_Z_Top_Cover-1" uid="SR_20_004_Z_Top_Cover-1" entityUid="SR_20_004_Z_Top_Cover*:*Default">
+<Transform>
+<Rotation>1.0935696792557792e-14 -8.7722603624353408e-16 1 3.5333534912577763e-16 1 9.5724992889733095e-16 -1 2.8512136815132285e-16 1.099120794378905e-14</Rotation>
+<Translation>2.289834988289385e-15 0.47899999999999998 1.0477729794899915e-15</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_FST_Lock_Nut_M4-4" uid="COTS_FST_Lock_Nut_M4-4" entityUid="COTS_FST_Lock_Nut_M4*:*Default">
+<Transform>
+<Rotation>-0.54694413860399771 8.7722603624353408e-16 0.83716910433121638 -8.1936367554566721e-16 -1 6.0812536743016681e-16 0.83716910433121638 -2.851213681513228e-16 0.54694413860399793</Rotation>
+<Translation>-0.012500000000000009 -0.042399999999999993 0</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_BRG_51108_40x60x13-1" uid="COTS_BRG_51108_40x60x13-1" entityUid="COTS_BRG_51108_40x60x13*:*Default">
+<Transform>
+<Rotation>0.0580393777407993 -8.8144802541451142e-16 0.99831429451423803 4.0829792000505806e-16 1 8.5919902471387662e-16 -0.99831429451423803 3.5774227321158533e-16 0.0580393777407993</Rotation>
+<Translation>0 -0.012999999999999998 0</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_SW_Micro_Limit_Switch-1" uid="COTS_SW_Micro_Limit_Switch-1" entityUid="COTS_SW_Micro_Limit_Switch*:*Default">
+<Transform>
+<Rotation>-2.9143354396410359e-15 1.9838867653572275e-16 -0.99999999999999967 1.0194691639009416e-15 -1 -2.7841256918953067e-16 -1 -9.5125518292643225e-16 2.8033131371785203e-15</Rotation>
+<Translation>0.0060000000000023914 0.48899999999999999 0.028250000000006905</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_LIN_Rod_D10_L400-2" uid="COTS_LIN_Rod_D10_L400-2" entityUid="COTS_LIN_Rod_D10_L400*:*Default">
+<Transform>
+<Rotation>1.0907941216942163e-14 -9.9920072216264444e-16 1 6.2450045135165065e-16 1 9.9920072216263694e-16 -1 6.2450045135163951e-16 1.0907941216942163e-14</Rotation>
+<Translation>0.033587572106362096 0.0020000000000001145 -0.033587572106361221</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_LIN_Rod_D10_L400-4" uid="COTS_LIN_Rod_D10_L400-4" entityUid="COTS_LIN_Rod_D10_L400*:*Default">
+<Transform>
+<Rotation>1.0935696792557792e-14 -8.7722603624353408e-16 1 3.5333534912577763e-16 1 9.5724992889733095e-16 -1 2.8512136815132285e-16 1.099120794378905e-14</Rotation>
+<Translation>-0.033587572106360049 0.0019999999999999723 0.033587572106360798</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_FST_Bolt_M4x60-1" uid="COTS_FST_Bolt_M4x60-1" entityUid="COTS_FST_Bolt_M4x60*:*Default">
+<Transform>
+<Rotation>-0.95620538883970796 0.29269652262010687 0 0 0 1 0.29269652262010676 0.95620538883970796 0</Rotation>
+<Translation>-0.012499999999999994 0.0058000000000000031 0</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_FST_Bolt_M4x60-2" uid="COTS_FST_Bolt_M4x60-2" entityUid="COTS_FST_Bolt_M4x60*:*Default">
+<Transform>
+<Rotation>1.0574874309554616e-14 -1 0 0 0 1 -1 -1.0658141036401503e-14 0</Rotation>
+<Translation>0.012499999999999999 0.0057999999999999961 0</Translation>
+</Transform>
+</Instance>
+<Instance name="SR_10_003_Base_Cover-1" uid="SR_10_003_Base_Cover-1" entityUid="SR_10_003_Base_Cover*:*Default">
+<Transform>
+<Rotation>-6.411537967210279e-15 8.7722603624353329e-16 -1 3.5333534912576106e-16 -1 -8.7722603624353566e-16 -1 -3.5333534912576668e-16 6.411537967210279e-15</Rotation>
+<Translation>0 0.039500000000000007 9.2287288921966118e-16</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_LIN_Rod_D10_L400-1" uid="COTS_LIN_Rod_D10_L400-1" entityUid="COTS_LIN_Rod_D10_L400*:*Default">
+<Transform>
+<Rotation>0.97529648962483495 -9.3864880602744616e-16 -0.22089988077288369 8.5555075885246645e-16 1 -4.7185699629208148e-16 0.22089988077288369 2.7120941146292572e-16 0.97529648962483495</Rotation>
+<Translation>-0.033587572106359813 0.0020000000000000018 -0.033587572106361319</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_FST_Lock_Nut_M4-1" uid="COTS_FST_Lock_Nut_M4-1" entityUid="COTS_FST_Lock_Nut_M4*:*Default">
+<Transform>
+<Rotation>-0.54694413860399771 8.7722603624353408e-16 0.83716910433121638 -8.1936367554566721e-16 -1 6.0812536743016681e-16 0.83716910433121638 -2.851213681513228e-16 0.54694413860399793</Rotation>
+<Translation>0 -0.042399999999999993 0.012500000000000004</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_FST_Lock_Nut_M4-2" uid="COTS_FST_Lock_Nut_M4-2" entityUid="COTS_FST_Lock_Nut_M4*:*Default">
+<Transform>
+<Rotation>-0.54694413860399771 8.7722603624353408e-16 0.83716910433121638 -8.1936367554566721e-16 -1 6.0812536743016681e-16 0.83716910433121638 -2.851213681513228e-16 0.54694413860399793</Rotation>
+<Translation>0.01249999999999999 -0.042399999999999993 0</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_LIN_Rod_Clamp_D10-3" uid="COTS_LIN_Rod_Clamp_D10-3" entityUid="COTS_LIN_Rod_Clamp_D10*:*Default">
+<Transform>
+<Rotation>-0.70710678118655879 -9.3975792448319995e-16 -0.70710678118653614 -5.1057941583182149e-16 1 -9.3160986062480997e-16 0.70710678118653614 -3.6592746357357143e-16 -0.70710678118655879</Rotation>
+<Translation>-0.033587572106362679 0.018000000000000044 -0.033587572106359445</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_LIN_Rod_Clamp_D10-4" uid="COTS_LIN_Rod_Clamp_D10-4" entityUid="COTS_LIN_Rod_Clamp_D10*:*Default">
+<Transform>
+<Rotation>0.70710678118654791 -1.4988010832439609e-15 0.70710678118654724 1.554312234475219e-15 1 5.8286708792820679e-16 -0.70710678118654724 6.106226635438361e-16 0.70710678118654802</Rotation>
+<Translation>0.033587572106363317 0.48799999999999966 0.033587572106362033</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_LIN_Rod_Clamp_D10-5" uid="COTS_LIN_Rod_Clamp_D10-5" entityUid="COTS_LIN_Rod_Clamp_D10*:*Default">
+<Transform>
+<Rotation>-0.70710678118654891 -1.1591687600701211e-15 0.70710678118654613 -6.3837823915946501e-16 1 1.0009339424109052e-15 -0.70710678118654613 2.563655963269532e-16 -0.70710678118654891</Rotation>
+<Translation>0.033587572106365739 0.48799999999999988 -0.03358757210635855</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_LIN_Rod_Clamp_D10-6" uid="COTS_LIN_Rod_Clamp_D10-6" entityUid="COTS_LIN_Rod_Clamp_D10*:*Default">
+<Transform>
+<Rotation>-0.70710678118655279 1.0903200172543522e-15 -0.70710678118654213 -8.4075886878755045e-16 1 2.2695333502106513e-15 0.70710678118654213 2.1310947385509462e-15 -0.70710678118655279</Rotation>
+<Translation>-0.033587572106358494 0.4880000000000001 -0.033587572106360278</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_LIN_Rod_Clamp_D10-8" uid="COTS_LIN_Rod_Clamp_D10-8" entityUid="COTS_LIN_Rod_Clamp_D10*:*Default">
+<Transform>
+<Rotation>0.70710678118655179 -7.1967269521961772e-16 -0.70710678118654313 6.4040716758927125e-16 1 -4.9053459276480332e-16 0.70710678118654313 -1.741898949467086e-16 0.70710678118655179</Rotation>
+<Translation>-0.033587572106360458 0.017999999999999985 0.033587572106362908</Translation>
+</Transform>
+</Instance>
+</Instance>
+<Instance name="COTS_LIN_Lead_Screw_D8_L380-1" uid="COTS_LIN_Lead_Screw_D8_L380-1" entityUid="COTS_LIN_Lead_Screw_D8_L380*:*Default">
+<Transform>
+<Rotation>0.81031921238383009 1.9389037942796108e-16 -0.58598871494393934 3.6194176814206829e-16 1 8.3137906156479542e-16 0.58598871494393934 -8.8577621795770218e-16 0.81031921238383009</Rotation>
+<Translation>-7.9778967721279187e-16 0.0080000000000000036 -0.032999999999998468</Translation>
+</Transform>
+</Instance>
+</Instance>
+<Instance name="SR_L1_0002_Assy-1" uid="SR_L1_0002_Assy-1" entityUid="SR_L1_0002_Assy" rigid="true">
+<Transform>
+<Rotation>-0.99032768404785976 -1.3057812600869939e-15 -0.13874825479407782 -1.5282125194029662e-15 1 1.4965947160522695e-15 0.13874825479407782 1.6941559991279309e-15 -0.99032768404785976</Rotation>
+<Translation>0.22579471196291223 0.40153318299904112 -0.031634602093047547</Translation>
+</Transform>
+<Instance name="sub2-1" uid="sub2-1" entityUid="sub2" rigid="true">
+<Transform>
+<Rotation>-1.0000000000000002 0 -2.2204460492503131e-16 0 1 -3.3306690738754676e-16 2.2204460492503131e-16 -3.8857805861880499e-16 -1.0000000000000002</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+<Instance name="COTS_FST_Washer_M8-1" uid="COTS_FST_Washer_M8-1" entityUid="COTS_FST_Washer_M8*:*Default">
+<Transform>
+<Rotation>0.75977562930438147 -1.0968892142535822e-16 -0.65018535289187418 0 1 0 0.65018535289187418 0 0.75977562930438147</Rotation>
+<Translation>-0.090000000000000052 0.016000000000000014 0</Translation>
+</Transform>
+</Instance>
+<Instance name="SR_20_003_Z_Mount_Platform-1" uid="SR_20_003_Z_Mount_Platform-1" entityUid="SR_20_003_Z_Mount_Platform*:*Default">
+<Transform>
+<Rotation>2.7755575615628904e-16 -8.8853071861355402e-16 1 -9.2294207309236984e-16 -1 -8.8853071861355382e-16 1 -9.2294207309236964e-16 -2.7755575615628987e-16</Rotation>
+<Translation>-0.22800000000000015 0.044999999999999929 -1.0531932491019149e-15</Translation>
+</Transform>
+</Instance>
+<Instance name="SR_30_002_Arm_1_Cover-1" uid="SR_30_002_Arm_1_Cover-1" entityUid="SR_30_002_Arm_1_Cover*:*Default">
+<Transform>
+<Rotation>1 0 -2.2204460492503121e-16 0 -1 4.9960036108132123e-16 -2.2204460492503121e-16 -4.9960036108132123e-16 -1</Rotation>
+<Translation>0 0.044999999999999929 5.6898930012039273e-16</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_MOT_NEMA17_20mm_Shaft-1" uid="COTS_MOT_NEMA17_20mm_Shaft-1" entityUid="COTS_MOT_NEMA17_20mm_Shaft*:*Default">
+<Transform>
+<Rotation>-4.7184478546569153e-16 1.0000000000000002 -2.3106905583672011e-15 6.9108190344644517e-16 -2.3106905583672003e-15 -1 -1.0000000000000002 -4.7184478546569153e-16 -7.4659305467770241e-16</Rotation>
+<Translation>-0.27522908501205218 0.10602614773667479 0.0084613756492737235</Translation>
+</Transform>
+</Instance>
+<Instance name="SR_30_001_Arm_1-1" uid="SR_30_001_Arm_1-1" entityUid="SR_30_001_Arm_1*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_SW_Micro_Limit_Switch-1" uid="COTS_SW_Micro_Limit_Switch-1" entityUid="COTS_SW_Micro_Limit_Switch*:*Default">
+<Transform>
+<Rotation>0.88294759285892721 0.46947156278589064 0 0 0 -1 -0.46947156278589064 0.88294759285892721 0</Rotation>
+<Translation>-0.052853056925170061 0 0.0095547267960772939</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_BRG_608_8x22x7-1" uid="COTS_BRG_608_8x22x7-1" entityUid="COTS_BRG_608_8x22x7*:*Default">
+<Transform>
+<Rotation>0.84071697261049549 -1.7551523189384899e-15 0.54147481193924729 -1.6132248902371343e-15 -1 -7.3666727294266446e-16 0.54147481193924729 -2.5419196452727869e-16 -0.84071697261049549</Rotation>
+<Translation>-0.089999999999999997 0.015999999999999959 0</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_FST_Bolt_M8x45-1" uid="COTS_FST_Bolt_M8x45-1" entityUid="COTS_FST_Bolt_M8x45*:*Default">
+<Transform>
+<Rotation>1.8601421220100794e-15 0.61815606275439861 0.7860553937732252 -1 1.0035563349172421e-15 1.577226871142211e-15 1.8612148271872084e-16 -0.7860553937732252 0.61815606275439861</Rotation>
+<Translation>-0.090000000000000135 0.016149999999999998 0</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_LIN_LM10UU_10x19x29-2" uid="COTS_LIN_LM10UU_10x19x29-2" entityUid="COTS_LIN_LM10UU_10x19x29*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>-0.19441242789363872 0.0099999999999997868 0.033587572106359598</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_FST_Lock_Nut_M8-1" uid="COTS_FST_Lock_Nut_M8-1" entityUid="COTS_FST_Lock_Nut_M8*:*Default">
+<Transform>
+<Rotation>-0.83716910433122227 1.0167083500307897e-16 -0.54694413860398872 0 -1 0 -0.54694413860398872 0 0.83716910433122227</Rotation>
+<Translation>-0.090000000000000052 0 0</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_LIN_LM10UU_10x19x29-3" uid="COTS_LIN_LM10UU_10x19x29-3" entityUid="COTS_LIN_LM10UU_10x19x29*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>-0.26158757210636085 0.0099999999999998979 0.033587572106360264</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_BRG_608_8x22x7-2" uid="COTS_BRG_608_8x22x7-2" entityUid="COTS_BRG_608_8x22x7*:*Default">
+<Transform>
+<Rotation>-0.93860490994591739 1.8428461346144058e-15 0.34499394636053576 -1.6883007037169147e-15 -1 7.484154645737802e-16 0.34499394636053576 1.2001290730983691e-16 0.93860490994591739</Rotation>
+<Translation>-0.09000000000000008 0.0069999999999999507 0</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_BRG_51107_35x52x12-1" uid="COTS_BRG_51107_35x52x12-1" grounded="true" entityUid="COTS_BRG_51107_35x52x12*:*Default">
+<Transform>
+<Rotation>0.82220645136300075 -1.2952384920273595e-15 -0.56918938090679583 1.8447150605596552e-15 1 3.8914663400501431e-16 0.56918938090679583 -1.3699510962745118e-15 0.82220645136300075</Rotation>
+<Translation>0 0.010000000000000009 0</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_LIN_Lead_Screw_Nut_D8-1" uid="COTS_LIN_Lead_Screw_Nut_D8-1" entityUid="COTS_LIN_Lead_Screw_Nut_D8*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>-0.19500000000000015 0.035999999999999865 -1.659263004771816e-15</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_LIN_LM10UU_10x19x29-1" uid="COTS_LIN_LM10UU_10x19x29-1" entityUid="COTS_LIN_LM10UU_10x19x29*:*Default">
+<Transform>
+<Rotation>-0.3643874776336995 2.6512411789416841e-16 0.93124742477160716 -1.6208094525633585e-16 1 -3.4811842275764484e-16 -0.93124742477160716 -2.7778745686099071e-16 -0.3643874776336995</Rotation>
+<Translation>-0.19441242789363924 0.0099999999999999534 -0.033587572106361027</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_LIN_LM10UU_10x19x29-4" uid="COTS_LIN_LM10UU_10x19x29-4" entityUid="COTS_LIN_LM10UU_10x19x29*:*Default">
+<Transform>
+<Rotation>0.99636204895483016 0 0.085221284914818382 0 1 -1.0576967019457513e-16 -0.085221284914818382 1.0858296628985351e-16 0.99636204895483016</Rotation>
+<Translation>-0.26158757210636163 0.010000000000000009 -0.03358757210636186</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_BRG_6806_30x42x7-1" uid="COTS_BRG_6806_30x42x7-1" entityUid="COTS_BRG_6806_30x42x7*:*Default">
+<Transform>
+<Rotation>-0.27725386454636358 6.5985077080323299e-16 -0.96079669784721189 2.0601764197407868e-15 1 0 0.96079669784721189 -1.9538267020670122e-15 -0.27725386454636358</Rotation>
+<Translation>0 0.0030000000000000027 0</Translation>
+</Transform>
+</Instance>
+</Instance>
+<Instance name="SR_30_004_GT2_J2_Idler_Pulley_80T-1" uid="SR_30_004_GT2_J2_Idler_Pulley_80T-1" entityUid="SR_30_004_GT2_J2_Idler_Pulley_80T*:*Default">
+<Transform>
+<Rotation>-0.8844408106639513 -3.021522124219508e-15 -0.4666523892921719 3.2812749512572874e-15 -1 2.5592635773138697e-16 -0.4666523892921719 -1.304863080626547e-15 0.8844408106639513</Rotation>
+<Translation>0.090000000000000163 0.034799999999999998 0</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_PUL_GT2_Metal_Drive_Pulley-1" uid="COTS_PUL_GT2_Metal_Drive_Pulley-1" entityUid="COTS_PUL_GT2_Metal_Drive_Pulley*:*Default">
+<Transform>
+<Rotation>0.95857082237004676 2.3456338836934076e-15 0.2848543110097026 2.554192801118081e-15 -1 -3.6067844577049766e-16 0.2848543110097026 1.0733086649218098e-15 -0.95857082237004676</Rotation>
+<Translation>0.23800000000000016 0.024999999999999967 8.5066502453212678e-16</Translation>
+</Transform>
+</Instance>
+</Instance>
+<Instance name="SR_Gripper_0004_Assy-1" uid="SR_Gripper_0004_Assy-1" entityUid="SR_Gripper_0004_Assy" rigid="true">
+<Transform>
+<Rotation>-0.18985841611535029 -2.8504732829328304e-15 -0.98181147978121064 -1.9441210815319201e-15 1 -2.5072859947559459e-15 0.98181147978121064 1.7070242922384408e-15 -0.18985841611535029</Rotation>
+<Translation>0.12129877309331201 0.32553318299903911 0.05618822386786107</Translation>
+</Transform>
+<Instance name="SR_Gripper_Link_004-5" uid="SR_Gripper_Link_004-5" entityUid="SR_Gripper_Link_004" rigid="true">
+<Transform>
+<Rotation>0.27853065008945382 -0.95105651629489885 0.13383639181387394 -0.43310366177189974 -1.9390423762766215e-15 0.90134411750439225 -0.8572291963766272 -0.30901699437573094 -0.41190605975934769</Rotation>
+<Translation>-0.0039866627041268178 -0.051193798867831986 0.0057975502177194382</Translation>
+</Transform>
+<Instance name="SR_50_007_Gripper_Link_1-1" uid="SR_50_007_Gripper_Link_1-1" entityUid="SR_50_007_Gripper_Link_1*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+<Instance name="SR_50_008_Gripper_Link_2-1" uid="SR_50_008_Gripper_Link_2-1" entityUid="SR_50_008_Gripper_Link_2*:*Default">
+<Transform>
+<Rotation>-1 0 -3.8857805861880471e-15 0 1 -3.3306690738754662e-16 3.8857805861880471e-15 -3.3306690738754642e-16 -1</Rotation>
+<Translation>-0.026999999999999993 -0.0075000000000000205 0</Translation>
+</Transform>
+</Instance>
+</Instance>
+<Instance name="SR_Gripper_Base_001_Assy-1" uid="SR_Gripper_Base_001_Assy-1" grounded="true" entityUid="SR_Gripper_Base_001_Assy" rigid="true">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+<Instance name="COTS_SRV_MG996R-1" uid="COTS_SRV_MG996R-1" entityUid="COTS_SRV_MG996R*:*Default">
+<Transform>
+<Rotation>1.493126293141858e-16 -0.95105651629489962 0.30901699437572899 -1 -1.9453227482556176e-16 -1.1552296131949861e-16 1.699826440202612e-16 -0.30901699437572899 -0.95105651629489962</Rotation>
+<Translation>0.042987754536416872 -0.049749999999999406 0.013967568146105169</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_LIN_Rod_D6_L125-2" uid="COTS_LIN_Rod_D6_L125-2" entityUid="COTS_LIN_Rod_D6_L125*:*Default">
+<Transform>
+<Rotation>-0.79764625488323804 0.30901699437572916 -0.51794685949210573 0.54460155691893997 0 -0.83869490531507729 -0.25917097883870188 -0.95105651629489962 -0.16829113625143338</Rotation>
+<Translation>-0.019313562148595656 -0.016499999999998849 0.05944103226875333</Translation>
+</Transform>
+</Instance>
+<Instance name="SR_40_003_J3_Coupler-1" uid="SR_40_003_J3_Coupler-1" entityUid="SR_40_003_J3_Coupler*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+<Instance name="SR_50_001_Gripper_To_J3_Connector-1" uid="SR_50_001_Gripper_To_J3_Connector-1" entityUid="SR_50_001_Gripper_To_J3_Connector*:*Default">
+<Transform>
+<Rotation>0.95105651629489962 -2.016441909532391e-16 -0.30901699437572899 2.495569350244375e-16 1 1.1552296131949868e-16 0.30901699437572899 -1.8698619913146363e-16 0.95105651629489962</Rotation>
+<Translation>-1.126043702726065e-13 -0.0044999999999988383 3.2210345501937354e-13</Translation>
+</Transform>
+</Instance>
+<Instance name="SR_50_002_Servo_Holder-1" uid="SR_50_002_Servo_Holder-1" grounded="true" entityUid="SR_50_002_Servo_Holder*:*Default">
+<Transform>
+<Rotation>-0.30901699437572899 -0.95105651629489962 6.9539524437404034e-16 -1.1552296131942093e-16 -6.9364614487450006e-16 -1 0.95105651629489962 -0.30901699437572899 1.0447958170491057e-16</Rotation>
+<Translation>0.013314791228015994 -0.040749999999998843 0.0043262379215822933</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_LIN_Rod_D6_L125-1" visible="false" uid="COTS_LIN_Rod_D6_L125-1" entityUid="COTS_LIN_Rod_D6_L125*:*Default">
+<Transform>
+<Rotation>-0.54085941508540802 -0.30901699437572894 -0.78229124391140992 -0.82254969132543154 0 0.56869324358606321 -0.17573587685474951 0.95105651629489962 -0.25418183333806843</Rotation>
+<Translation>0.019313562148370475 -0.062499999999998834 -0.059441032268109123</Translation>
+</Transform>
+</Instance>
+<Instance name="SR_50_003_Gripper_Cover-1" uid="SR_50_003_Gripper_Cover-1" entityUid="SR_50_003_Gripper_Cover*:*Default">
+<Transform>
+<Rotation>0.30901699437572899 0.95105651629489962 2.7304130752988521e-16 1.1552296131942093e-16 2.495569350244375e-16 -1 -0.95105651629489962 0.30901699437572899 0</Rotation>
+<Translation>-0.010937149937503943 -0.039499999999998925 -0.0035536954349987826</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_BRG_51107_35x52x12-1" uid="COTS_BRG_51107_35x52x12-1" entityUid="COTS_BRG_51107_35x52x12*:*Default">
+<Transform>
+<Rotation>-0.63806986628366891 -8.6827683124320964e-16 -0.76997847095924743 -1.8214003450993084e-15 -1 2.6370315307130442e-15 -0.76997847095924743 3.0850494089121025e-15 0.63806986628366891</Rotation>
+<Translation>1.2490009027033011e-15 0.018000000000001126 1.4155343563970746e-15</Translation>
+</Transform>
+</Instance>
+<Instance name="SR_40_004_GT2_J3_Driven_Pulley_90T-1" uid="SR_40_004_GT2_J3_Driven_Pulley_90T-1" entityUid="SR_40_004_GT2_J3_Driven_Pulley_90T*:*Default">
+<Transform>
+<Rotation>-2.4980018054066022e-16 2.4173481408692573e-15 -1 4.2755663056309365e-15 1 2.1443068333393288e-15 1 -4.3083178367886121e-15 -2.4980018054066022e-16</Rotation>
+<Translation>-1.1393663790215669e-13 0.036200000000030763 3.2193692156567977e-13</Translation>
+</Transform>
+</Instance>
+</Instance>
+<Instance name="SR_Gripper_RightG_002_Assy-1" uid="SR_Gripper_RightG_002_Assy-1" entityUid="SR_Gripper_RightG_002_Assy" rigid="true">
+<Transform>
+<Rotation>-0.3090169943757286 -0.95105651629489973 2.3290184563855482e-15 -4.9022323213045014e-16 -2.2895917427731935e-15 -1 0.95105651629489973 -0.3090169943757286 2.4129275934244669e-16</Rotation>
+<Translation>0.0010453685770698273 -0.014499999999998847 -0.032341925457368498</Translation>
+</Transform>
+<Instance name="SR_50_009_Gripper_End-1" uid="SR_50_009_Gripper_End-1" entityUid="SR_50_009_Gripper_End*:*Default">
+<Transform>
+<Rotation>1.2653064089472632e-16 1 0 1.373428845550541e-16 0 1 1 0 0</Rotation>
+<Translation>-0.023500000000000021 -0.009000000000000008 0.086999999999999994</Translation>
+</Transform>
+</Instance>
+<Instance name="SR_50_005_Gripper_Hand_Left-1" uid="SR_50_005_Gripper_Hand_Left-1" entityUid="SR_50_005_Gripper_Hand_Left*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+<Instance name="SR_50_005_Gripper_Hand_Left-2" uid="SR_50_005_Gripper_Hand_Left-2" entityUid="SR_50_005_Gripper_Hand_Left*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.02200000000000002 0</Translation>
+</Transform>
+</Instance>
+<Instance name="SR_50_004_Gripper_Slider-1" uid="SR_50_004_Gripper_Slider-1" entityUid="SR_50_004_Gripper_Slider*:*Default">
+<Transform>
+<Rotation>0 1 1.265306408947265e-16 1 0 -3.0674585634824761e-16 -3.0674585634824761e-16 1.265306408947265e-16 -1</Rotation>
+<Translation>-0.021000000000000019 -0.009000000000000008 0.025000000000000022</Translation>
+</Transform>
+</Instance>
+<Instance name="SR_50_010_Wide_Gripper_End-1" uid="SR_50_010_Wide_Gripper_End-1" entityUid="SR_50_010_Wide_Gripper_End*:*Default">
+<Transform>
+<Rotation>1 3.8857805861880435e-16 0 0 -1.3734335350181476e-16 1 5.1510869951353092e-16 -1 0</Rotation>
+<Translation>-0.015499999999999986 -0.018000000000000016 0.086999999999999994</Translation>
+</Transform>
+</Instance>
+</Instance>
+<Instance name="SR_Gripper_LeftG_003_Assy-1" uid="SR_Gripper_LeftG_003_Assy-1" entityUid="SR_Gripper_LeftG_003_Assy" rigid="true">
+<Transform>
+<Rotation>-0.30901699437572888 -0.95105651629489962 -1.8921889061873969e-15 -1.9878968816634692e-16 2.0541558410727299e-15 -1 0.95105651629489962 -0.30901699437572894 -8.238292922904777e-16</Rotation>
+<Translation>-0.016546318892889572 -0.010843538396717423 0.043790555074269127</Translation>
+</Transform>
+<Instance name="SR_50_006_Gripper_Hand_Right-1" uid="SR_50_006_Gripper_Hand_Right-1" entityUid="SR_50_006_Gripper_Hand_Right*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>-0.015678350875681257 0.0067955413073271798 0.003656461603281369</Translation>
+</Transform>
+</Instance>
+<Instance name="SR_50_004_Gripper_Slider-1" uid="SR_50_004_Gripper_Slider-1" entityUid="SR_50_004_Gripper_Slider*:*Default">
+<Transform>
+<Rotation>0 -1 1.1552296131946003e-16 -1 0 -6.9413263590691494e-16 6.9413263590691494e-16 -1.1552296131946008e-16 -1</Rotation>
+<Translation>0.0053216491243187475 -0.0022044586926728282 0.028656461603281447</Translation>
+</Transform>
+</Instance>
+<Instance name="SR_50_006_Gripper_Hand_Right-2" uid="SR_50_006_Gripper_Hand_Right-2" entityUid="SR_50_006_Gripper_Hand_Right*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>-0.015678350875681257 -0.015204458692672812 0.0036564616032814246</Translation>
+</Transform>
+</Instance>
+<Instance name="SR_50_009_Gripper_End-1" uid="SR_50_009_Gripper_End-1" entityUid="SR_50_009_Gripper_End*:*Default">
+<Transform>
+<Rotation>-1.155229613194604e-16 -1 0 -2.4955740397122887e-16 0 1 -1 0 0</Rotation>
+<Translation>0.0078216491243187497 -0.0022044586926727935 0.090656461603281363</Translation>
+</Transform>
+</Instance>
+<Instance name="SR_50_011_Wide_Gripper_End_Left-1" uid="SR_50_011_Wide_Gripper_End_Left-1" entityUid="SR_50_011_Wide_Gripper_End_Left*:*Default">
+<Transform>
+<Rotation>1 3.5144535405230577e-16 0 0 -1.9433592721758369e-16 1 3.5144535405230577e-16 -1 -1.9433592721758372e-16</Rotation>
+<Translation>-0.00017835087568124353 -0.011204458692672795 0.090656461603281363</Translation>
+</Transform>
+</Instance>
+</Instance>
+<Instance name="COTS_SRV_MG996R_Horn-4" uid="COTS_SRV_MG996R_Horn-4" entityUid="COTS_SRV_MG996R_Horn*:*Default">
+<Transform>
+<Rotation>-0.1544110867718603 0.95105651629489918 -0.26767278362759073 -0.86620732354328334 -4.7040611331024544e-16 0.49968477327209154 0.47522845971376193 0.30901699437573005 0.82381211951820377</Rotation>
+<Translation>-0.0019021130327025668 -0.039499999999999424 -0.00061803398842930068</Translation>
+</Transform>
+</Instance>
+<Instance name="SR_Gripper_Link_004-4" uid="SR_Gripper_Link_004-4" entityUid="SR_Gripper_Link_004" rigid="true">
+<Transform>
+<Rotation>-0.27853065008945121 -0.95105651629489851 -0.13383639181388285 0.43310366177192589 -2.225406974162052e-15 -0.9013441175043797 0.85722919637661477 -0.30901699437573232 0.41190605975937244</Rotation>
+<Translation>0.00018243663871464477 -0.027806201132167474 -0.0070336181945559462</Translation>
+</Transform>
+<Instance name="SR_50_007_Gripper_Link_1-1" uid="SR_50_007_Gripper_Link_1-1" entityUid="SR_50_007_Gripper_Link_1*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+<Instance name="SR_50_008_Gripper_Link_2-1" uid="SR_50_008_Gripper_Link_2-1" entityUid="SR_50_008_Gripper_Link_2*:*Default">
+<Transform>
+<Rotation>-1 -1.1102230246251478e-16 -3.7886360715333467e-15 -1.1102230246251565e-16 1 2.2204460492503155e-16 3.7886360715333467e-15 2.22044604925032e-16 -1</Rotation>
+<Translation>-0.026999999999999965 -0.0075000000000000414 0</Translation>
+</Transform>
+</Instance>
+</Instance>
+</Instance>
+<Instance name="SR_Base_0000_Assy-1" uid="SR_Base_0000_Assy-1" grounded="true" entityUid="SR_Base_0000_Assy" rigid="true">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+<Instance name="sub-1" uid="sub-1" grounded="true" entityUid="sub" rigid="true">
+<Transform>
+<Rotation>0.71210381396746891 -0.70207418278482825 0 0 0 -1 0.70207418278482825 0.71210381396746891 1.2246467991473527e-16</Rotation>
+<Translation>0.13186897700690706 0.053026147736674675 -0.00015607441369918962</Translation>
+</Transform>
+<Instance name="COTS_MOT_NEMA17_20mm_Shaft-1" uid="COTS_MOT_NEMA17_20mm_Shaft-1" entityUid="COTS_MOT_NEMA17_20mm_Shaft*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+<Instance name="SR_10_001_Base-1" uid="SR_10_001_Base-1" grounded="true" entityUid="SR_10_001_Base*:*Default">
+<Transform>
+<Rotation>-0.71210381396746891 0 -0.70207418278482825 0.70207418278482825 0 -0.71210381396746891 0 -1 -1.2246467991473527e-16</Rotation>
+<Translation>-0.063530413560538082 0.062854792683698313 0.06302614773667467</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_BRG_608_8x22x7-2" uid="COTS_BRG_608_8x22x7-2" entityUid="COTS_BRG_608_8x22x7*:*Default">
+<Transform>
+<Rotation>-0.56950388592196255 0 -0.82198863977538272 0.82198863977538272 0 -0.56950388592196255 0 -1 0</Rotation>
+<Translation>-0.037538624350725427 0.037229085012052084 0.060026147736674695</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_BRG_608_8x22x7-1" uid="COTS_BRG_608_8x22x7-1" entityUid="COTS_BRG_608_8x22x7*:*Default">
+<Transform>
+<Rotation>-0.66396083941521766 0 -0.74776734598606254 0.74776734598606254 0 -0.66396083941521766 0 -1 0</Rotation>
+<Translation>-0.037538624350725448 0.037229085012052104 0.070526147736674649</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_FST_Lock_Nut_M8-1" uid="COTS_FST_Lock_Nut_M8-1" entityUid="COTS_FST_Lock_Nut_M8*:*Default">
+<Transform>
+<Rotation>-0.3040826234699055 0 0.95264566240741333 -0.95264566240741333 0 -0.3040826234699055 0 -1 0</Rotation>
+<Translation>-0.037538624350725427 0.037229085012052084 0.053026147736674689</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_SW_Micro_Limit_Switch-1" uid="COTS_SW_Micro_Limit_Switch-1" entityUid="COTS_SW_Micro_Limit_Switch*:*Default">
+<Transform>
+<Rotation>-0.29914648462461763 -0.95420720010736337 0 0.95420720010736337 -0.29914648462461763 0 0 0 1</Rotation>
+<Translation>-0.059099479795292634 0.054898690094218335 0.047026147736674705</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_FST_Bolt_M8x45-1" uid="COTS_FST_Bolt_M8x45-1" entityUid="COTS_FST_Bolt_M8x45*:*Default">
+<Transform>
+<Rotation>0 0.26713585971174664 0.96365887764087255 0 0.96365887764087255 -0.26713585971174664 -1 0 0</Rotation>
+<Translation>-0.037538624350725421 0.037229085012052091 0.070676147736674633</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_FST_Washer_M8-1" uid="COTS_FST_Washer_M8-1" entityUid="COTS_FST_Washer_M8*:*Default">
+<Transform>
+<Rotation>-0.99751747367741195 0 -0.070419384463613566 0.070419384463613566 0 -0.99751747367741195 0 -1 0</Rotation>
+<Translation>-0.037538624350725469 0.037229085012052125 0.071726147736674628</Translation>
+</Transform>
+</Instance>
+<Instance name="SR_60_002_Arduino_UNO_Case_P2-1" uid="SR_60_002_Arduino_UNO_Case_P2-1" entityUid="SR_60_002_Arduino_UNO_Case_P2*:*Default">
+<Transform>
+<Rotation>-0.71210381396746891 0 -0.70207418278482825 0.70207418278482825 0 -0.71210381396746891 0 -1 -1.2246467991473527e-16</Rotation>
+<Translation>0.08922588416666663 0.010550266066228636 0.055026147736674733</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_BRG_51108_40x60x13-1" uid="COTS_BRG_51108_40x60x13-1" entityUid="COTS_BRG_51108_40x60x13*:*Default">
+<Transform>
+<Rotation>-0.71210381396746791 1.2680838888050168e-16 -0.70207418278482914 0.70207418278482925 5.3660946340150251e-16 -0.7121038139674678 1.8929439847264921e-16 -0.99999999999999989 -5.2666169272404661e-16</Rotation>
+<Translation>-0.093794825654155464 0.092692945452053505 0.076026147736674682</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_BRG_6807_35x47x7-1" uid="COTS_BRG_6807_35x47x7-1" entityUid="COTS_BRG_6807_35x47x7*:*Default">
+<Transform>
+<Rotation>-0.71772498004714191 2.2507588878088726e-16 -0.69632668555522814 0.69632668555522814 5.1767974670680944e-16 -0.71772498004714191 1.0936205395807879e-16 -0.99999999999999978 -5.3120928609947147e-16</Rotation>
+<Translation>-0.093794825654155464 0.092692945452053505 0.06302614773667467</Translation>
+</Transform>
+</Instance>
+<Instance name="SR_60_001_Arduino_UNO_Case_P1-1" uid="SR_60_001_Arduino_UNO_Case_P1-1" entityUid="SR_60_001_Arduino_UNO_Case_P1*:*Default">
+<Transform>
+<Rotation>-0.71210381396746891 0 -0.70207418278482825 0.70207418278482825 0 -0.71210381396746891 0 -1 -1.2246467991473527e-16</Rotation>
+<Translation>0.088869832259682674 0.010901303157621139 0.095526147736674588</Translation>
+</Transform>
+</Instance>
+</Instance>
+<Instance name="SR_10_004_GT2_J1_Idler_Pulley_80T-1" uid="SR_10_004_GT2_J1_Idler_Pulley_80T-1" entityUid="SR_10_004_GT2_J1_Idler_Pulley_80T*:*Default">
+<Transform>
+<Rotation>-0.99390947807457763 0 0.11019958889905479 0 1 -1.2191400801134416e-16 -0.11019958889905479 -1.2264592668657483e-16 -0.99390947807457763</Rotation>
+<Translation>0.079000000000000001 -0.036299999999999964 0</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_PUL_GT2_Metal_Drive_Pulley-1" uid="COTS_PUL_GT2_Metal_Drive_Pulley-1" entityUid="COTS_PUL_GT2_Metal_Drive_Pulley*:*Default">
+<Transform>
+<Rotation>-0.5187842821814278 0 -0.85490518103559332 -1.0469568835964773e-16 -1 0 -0.85490518103559332 1.224646785791911e-16 0.5187842821814278</Rotation>
+<Translation>0.11175677544250352 -0.029299999999999944 0.032295412408102103</Translation>
+</Transform>
+</Instance>
+</Instance>
+<Instance name="SR_L2_0003_Assy-1" uid="SR_L2_0003_Assy-1" entityUid="SR_L2_0003_Assy" rigid="true">
+<Transform>
+<Rotation>-0.76553801369671481 1.16987029786493e-15 0.64339066638030173 -2.8222744295116399e-15 -1 -1.5397924072850229e-15 0.64339066638030173 -2.9945946468898385e-15 0.76553801369671481</Rotation>
+<Translation>0.14536600766991148 0.41533138640741551 0.054262736228741476</Translation>
+</Transform>
+<Instance name="SR_30_005_GT2_J2_Driven_Pulley_92T-1" uid="SR_30_005_GT2_J2_Driven_Pulley_92T-1" entityUid="SR_30_005_GT2_J2_Driven_Pulley_92T*:*Default">
+<Transform>
+<Rotation>-0.49999999999873301 -2.1582990054857172e-16 0.86602540378517023 2.1750535577230834e-16 -1 -1.2364212665666291e-16 0.86602540378517023 1.2654410022997576e-16 0.49999999999873301</Rotation>
+<Translation>-0.11683677627181462 -0.0044017965916247626 -0.014010600109518268</Translation>
+</Transform>
+</Instance>
+<Instance name="sub3-1" uid="sub3-1" grounded="true" entityUid="sub3" rigid="true">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0.02716322372818359 0.032798203408375026 -0.014010600109520016</Translation>
+</Transform>
+<Instance name="SR_30_003_J2_Coupler-1" uid="SR_30_003_J2_Coupler-1" entityUid="SR_30_003_J2_Coupler*:*Default">
+<Transform>
+<Rotation>-0.49999999999990785 0 0.86602540378449189 0 -1 0 0.86602540378449189 0 0.49999999999990785</Rotation>
+<Translation>-0.14399999999999838 0 3.0947466811426239e-15</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_BRG_51107_35x52x12-1" uid="COTS_BRG_51107_35x52x12-1" entityUid="COTS_BRG_51107_35x52x12*:*Default">
+<Transform>
+<Rotation>0.82220645136389325 -1.3430876120788938e-15 -0.56918938090550653 -1.8431634621269594e-15 -1 -3.0283993901270204e-16 -0.56918938090550653 1.2981060215025858e-15 -0.82220645136389325</Rotation>
+<Translation>-0.14399999999999841 -0.0069999999999997842 3.0808688933348094e-15</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_FST_Lock_Nut_M4-1" uid="COTS_FST_Lock_Nut_M4-1" entityUid="COTS_FST_Lock_Nut_M4*:*Default">
+<Transform>
+<Rotation>0.82239590669798535 0 -0.56891561118183298 0 -1 -2.4794223253820876e-16 -0.56891561118183298 2.5984733779695965e-16 -0.82239590669798535</Rotation>
+<Translation>-0.15352627944162783 -0.045399999999999829 -0.0054999999999959109</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_FST_Lock_Nut_M4-2" uid="COTS_FST_Lock_Nut_M4-2" entityUid="COTS_FST_Lock_Nut_M4*:*Default">
+<Transform>
+<Rotation>0.82239590669798535 0 -0.56891561118183298 0 -1 -2.4794223253820876e-16 -0.56891561118183298 2.5984733779695965e-16 -0.82239590669798535</Rotation>
+<Translation>-0.14949999999999738 -0.045399999999999774 0.0095262794416325347</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_FST_Lock_Nut_M4-3" uid="COTS_FST_Lock_Nut_M4-3" entityUid="COTS_FST_Lock_Nut_M4*:*Default">
+<Transform>
+<Rotation>0.82239590669798535 0 -0.56891561118183298 0 -1 -2.4794223253820876e-16 -0.56891561118183298 2.5984733779695965e-16 -0.82239590669798535</Rotation>
+<Translation>-0.13447372055836918 -0.045399999999999829 0.0055000000000023641</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_FST_Bolt_M4x50-2" uid="COTS_FST_Bolt_M4x50-2" entityUid="COTS_FST_Bolt_M4x50*:*Default">
+<Transform>
+<Rotation>0.82239590669798535 -0.56891561118183298 0 -1.2644913846173442e-16 0 1 -0.56891561118183298 -0.82239590669798535 -1.4359421757211856e-16</Rotation>
+<Translation>-0.13849999999999937 -0.0021999999999997577 -0.0095262794416260815</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_PUL_GT2_Metal_Drive_Pulley-1" uid="COTS_PUL_GT2_Metal_Drive_Pulley-1" entityUid="COTS_PUL_GT2_Metal_Drive_Pulley*:*Default">
+<Transform>
+<Rotation>-0.90713258800361074 -1.5974133115306673e-15 -0.4208449450591889 1.6354040531043355e-16 -1 3.4432170266758329e-15 -0.4208449450591889 3.0546292195787197e-15 0.90713258800361074</Rotation>
+<Translation>-0.15000000000000005 0.01900000000000035 4.0523140398818214e-15</Translation>
+</Transform>
+</Instance>
+<Instance name="SR_40_002_Arm_2_Cover-1" uid="SR_40_002_Arm_2_Cover-1" entityUid="SR_40_002_Arm_2_Cover*:*Default">
+<Transform>
+<Rotation>1 0 -9.4368957093138306e-16 0 -1 0 -9.4368957093138306e-16 0 -1</Rotation>
+<Translation>0 0.03900000000000009 0</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_SW_Micro_Limit_Switch-1" uid="COTS_SW_Micro_Limit_Switch-1" entityUid="COTS_SW_Micro_Limit_Switch*:*Default">
+<Transform>
+<Rotation>0.88294759285889601 0.46947156278594915 -1.8825977577137208e-15 1.4631410403500177e-15 1.2582676885009636e-15 0.99999999999999978 0.46947156278594915 -0.88294759285889601 4.2408131594467014e-16</Rotation>
+<Translation>-0.051241059057329279 0.03900000000000009 -0.0095547267960807147</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_FST_Lock_Nut_M4-4" uid="COTS_FST_Lock_Nut_M4-4" entityUid="COTS_FST_Lock_Nut_M4*:*Default">
+<Transform>
+<Rotation>0.82239590669798535 0 -0.56891561118183298 0 -1 -2.4794223253820876e-16 -0.56891561118183298 2.5984733779695965e-16 -0.82239590669798535</Rotation>
+<Translation>-0.13849999999999937 -0.045399999999999774 -0.0095262794416260815</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_FST_Bolt_M4x50-1" uid="COTS_FST_Bolt_M4x50-1" entityUid="COTS_FST_Bolt_M4x50*:*Default">
+<Transform>
+<Rotation>0.82239590669798535 -0.56891561118183298 0 -1.2644913846173442e-16 0 1 -0.56891561118183298 -0.82239590669798535 -1.4359421757211856e-16</Rotation>
+<Translation>-0.15352627944162783 -0.0021999999999998132 -0.0054999999999958693</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_FST_Bolt_M4x50-3" uid="COTS_FST_Bolt_M4x50-3" entityUid="COTS_FST_Bolt_M4x50*:*Default">
+<Transform>
+<Rotation>0.82239590669798535 -0.56891561118183298 0 -1.2644913846173442e-16 0 1 -0.56891561118183298 -0.82239590669798535 -1.4359421757211856e-16</Rotation>
+<Translation>-0.13447372055836918 -0.0021999999999998132 0.0055000000000023641</Translation>
+</Transform>
+</Instance>
+<Instance name="SR_40_001_Arm_2-1" uid="SR_40_001_Arm_2-1" grounded="true" entityUid="SR_40_001_Arm_2*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_FST_Bolt_M4x50-4" uid="COTS_FST_Bolt_M4x50-4" entityUid="COTS_FST_Bolt_M4x50*:*Default">
+<Transform>
+<Rotation>0.82239590669798535 -0.56891561118183298 0 -1.2644913846173442e-16 0 1 -0.56891561118183298 -0.82239590669798535 -1.4359421757211856e-16</Rotation>
+<Translation>-0.14949999999998434 -0.0021999999999997577 0.009526279441640001</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_BRG_51107_35x52x12-2" uid="COTS_BRG_51107_35x52x12-2" entityUid="COTS_BRG_51107_35x52x12*:*Default">
+<Transform>
+<Rotation>0.99175252481806875 1.3690790601416178e-15 -0.12816758372141623 9.7180332521136594e-16 -1 -3.1621931768455997e-15 -0.12816758372141623 3.0115593830543145e-15 -0.99175252481806875</Rotation>
+<Translation>-0.0075000000000003328 0.031000000000000139 0</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_BRG_6806_30x42x7-1" uid="COTS_BRG_6806_30x42x7-1" entityUid="COTS_BRG_6806_30x42x7*:*Default">
+<Transform>
+<Rotation>-0.37762768679709513 -1.4651432723869651e-15 -0.92595752071262694 2.3062037877499435e-15 1 -2.5228259631606418e-15 0.92595752071262694 -3.0881356742230139e-15 -0.37762768679709513</Rotation>
+<Translation>-0.0075000000000000552 0.031000000000000139 0</Translation>
+</Transform>
+</Instance>
+<Instance name="COTS_MOT_NEMA17_L24_20mm_Shaft-1" uid="COTS_MOT_NEMA17_L24_20mm_Shaft-1" entityUid="COTS_MOT_NEMA17_L24_20mm_Shaft*:*Default">
+<Transform>
+<Rotation>1 0 2.6145752229922437e-14 0 -1 0 2.6145752229922437e-14 0 -1</Rotation>
+<Translation>-0.15000000000000008 0.06299999999999889 4.0939474033052647e-15</Translation>
+</Transform>
+</Instance>
+</Instance>
+</Instance>
+</InstanceTree>
+<Constraints>
+<Coincident name="Coincident470">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>SR_Base_0000_Assy-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>SR_Z_0001_Assy-1</Uid>
+</InstancePath>
+<Position>0 -0.012999999999999998 0</Position>
+<Axis>-8.8144802541451142e-16 1 3.5774227321158533e-16</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident472">
+<ConstraintGeometry geomType="point">
+<InstancePath>
+<Uid>SR_Base_0000_Assy-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="point">
+<InstancePath>
+<Uid>SR_Z_0001_Assy-1</Uid>
+</InstancePath>
+<Position>0 -0.012999999999999998 0</Position>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident473">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>SR_Z_0001_Assy-1</Uid>
+</InstancePath>
+<Position>0 -0.012999999999999998 0</Position>
+<Axis>-8.8144802541451142e-16 1 3.5774227321158533e-16</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>SR_L1_0002_Assy-1</Uid>
+</InstancePath>
+<Position>0.22800000000000012 1.6653345369377348e-16 1.0471005456060632e-15</Position>
+<Axis>-8.8853071861355382e-16 1 -1.3670312829424325e-15</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Parallel name="Parallel1">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>SR_Z_0001_Assy-1</Uid>
+</InstancePath>
+<Position>0 -0.012999999999999998 0</Position>
+<Axis>-1 -8.8144802541451142e-16 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>SR_L1_0002_Assy-1</Uid>
+</InstancePath>
+<Position>0.22800000000000012 1.6653345369377348e-16 1.0471005456060632e-15</Position>
+<Axis>3.0531133177191805e-16 1.3670312829424327e-15 0.99999999999999989</Axis>
+</ConstraintGeometry>
+</Parallel>
+<Coincident name="Coincident475">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>SR_L2_0003_Assy-1</Uid>
+</InstancePath>
+<Position>-0.11683677627181462 0.013798203408375231 -0.014010600109518226</Position>
+<Axis>-1.3430876120788938e-15 -1 1.2981060215025858e-15</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>SR_L1_0002_Assy-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 -3.8857805861880499e-16</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident477">
+<ConstraintGeometry geomType="point">
+<InstancePath>
+<Uid>SR_L2_0003_Assy-1</Uid>
+</InstancePath>
+<Position>-0.11683677627181462 0.013798203408375231 -0.014010600109518226</Position>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="point">
+<InstancePath>
+<Uid>SR_L1_0002_Assy-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident484">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>SR_L2_0003_Assy-1</Uid>
+</InstancePath>
+<Position>0.019663223728183514 0.071798203408375172 -0.014010600109520224</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>SR_Gripper_0004_Assy-1</Uid>
+</InstancePath>
+<Position>0 0.018000000000001126 0</Position>
+<Axis>1.0584235103525476e-15 1 -2.8555935813060749e-15</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident492">
+<ConstraintGeometry geomType="point">
+<InstancePath>
+<Uid>SR_L2_0003_Assy-1</Uid>
+</InstancePath>
+<Position>0.019663223728183514 0.071798203408375172 -0.014010600109520224</Position>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="point">
+<InstancePath>
+<Uid>SR_Gripper_0004_Assy-1</Uid>
+</InstancePath>
+<Position>0 0.018000000000001126 0</Position>
+</ConstraintGeometry>
+</Coincident>
+</Constraints>
+</RootAssembly>
+<Assemblies>
+<Assembly name="SR_Z_0001_Assy" uid="SR_Z_0001_Assy" version="390">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<AssemblyFile name="SR_Z_0001_Assy.SLDASM" type="SolidWorks Assembly"/>
+</Assembly>
+<Assembly name="sub1" uid="sub1" version="121">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<AssemblyFile name="sub1.SLDASM" type="SolidWorks Assembly"/>
+</Assembly>
+<Assembly name="SR_L1_0002_Assy" uid="SR_L1_0002_Assy" version="195">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<AssemblyFile name="SR_L1_0002_Assy.SLDASM" type="SolidWorks Assembly"/>
+</Assembly>
+<Assembly name="sub2" uid="sub2" version="103">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<AssemblyFile name="sub2.SLDASM" type="SolidWorks Assembly"/>
+</Assembly>
+<Assembly name="SR_Gripper_0004_Assy" uid="SR_Gripper_0004_Assy" version="534">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<AssemblyFile name="SR_Gripper_0004_Assy.SLDASM" type="SolidWorks Assembly"/>
+</Assembly>
+<Assembly name="SR_Gripper_Link_004" uid="SR_Gripper_Link_004" version="105">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<AssemblyFile name="SR_Gripper_Link_004.SLDASM" type="SolidWorks Assembly"/>
+</Assembly>
+<Assembly name="SR_Gripper_Base_001_Assy" uid="SR_Gripper_Base_001_Assy" version="110">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<AssemblyFile name="SR_Gripper_Base_001_Assy.SLDASM" type="SolidWorks Assembly"/>
+</Assembly>
+<Assembly name="SR_Gripper_RightG_002_Assy" uid="SR_Gripper_RightG_002_Assy" version="108">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<AssemblyFile name="SR_Gripper_RightG_002_Assy.SLDASM" type="SolidWorks Assembly"/>
+</Assembly>
+<Assembly name="SR_Gripper_LeftG_003_Assy" uid="SR_Gripper_LeftG_003_Assy" version="107">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<AssemblyFile name="SR_Gripper_LeftG_003_Assy.SLDASM" type="SolidWorks Assembly"/>
+</Assembly>
+<Assembly name="SR_Base_0000_Assy" uid="SR_Base_0000_Assy" version="154">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<AssemblyFile name="SR_Base_0000_Assy.SLDASM" type="SolidWorks Assembly"/>
+</Assembly>
+<Assembly name="sub" uid="sub" version="103">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<AssemblyFile name="sub.SLDASM" type="SolidWorks Assembly"/>
+</Assembly>
+<Assembly name="SR_L2_0003_Assy" uid="SR_L2_0003_Assy" version="171">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<AssemblyFile name="SR_L2_0003_Assy.SLDASM" type="SolidWorks Assembly"/>
+</Assembly>
+<Assembly name="sub3" uid="sub3" version="103">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<AssemblyFile name="sub3.SLDASM" type="SolidWorks Assembly"/>
+</Assembly>
+</Assemblies>
+<Parts>
+<Part name="COTS_BRG_51107_35x52x12" uid="COTS_BRG_51107_35x52x12*:*Default" version="199">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="COTS_BRG_51107_35x52x12.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.087683120890712007</Mass>
+<CenterOfMass>0 0.0060000000000000001 -2.6641710531694482e-10</CenterOfMass>
+<Inertia>2.2739844213101325e-05 4.3023547393228419e-05 2.2739877940711155e-05 0 0 -4.4115784654233494e-15</Inertia>
+</MassProperties>
+<GeometryFile name="COTS_BRG_51107_35x52x12_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="1" g="0.94901960784313721" b="0.90980392156862744" a="1"/>
+<Diffuse r="1" g="0.94901960784313721" b="0.90980392156862744" a="1"/>
+<Specular r="0.5" g="0.47450980392156861" b="0.45490196078431372" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="COTS_BRG_51108_40x60x13" uid="COTS_BRG_51108_40x60x13*:*Default" version="233">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="COTS_BRG_51108_40x60x13.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.13489041260162477</Mass>
+<CenterOfMass>0 0.0065000000000000006 2.4205113303879027e-11</CenterOfMass>
+<Inertia>4.5905245537319821e-05 8.7620285384050286e-05 4.5905320677474052e-05 0 0 -4.7839988793430597e-14</Inertia>
+</MassProperties>
+<GeometryFile name="COTS_BRG_51108_40x60x13_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="1" g="0.94901960784313721" b="0.90980392156862744" a="1"/>
+<Diffuse r="1" g="0.94901960784313721" b="0.90980392156862744" a="1"/>
+<Specular r="0.5" g="0.47450980392156861" b="0.45490196078431372" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="COTS_BRG_608_8x22x7" uid="COTS_BRG_608_8x22x7*:*Default" version="121">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="COTS_BRG_608_8x22x7.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.017501050836930244</Mass>
+<CenterOfMass>0 0.0035000000000000001 0</CenterOfMass>
+<Inertia>6.701124956128248e-07 1.2014836423068352e-06 6.701124956128248e-07 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="COTS_BRG_608_8x22x7_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="1" g="0.94901960784313721" b="0.90980392156862744" a="1"/>
+<Diffuse r="1" g="0.94901960784313721" b="0.90980392156862744" a="1"/>
+<Specular r="0.5" g="0.47450980392156861" b="0.45490196078431372" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="COTS_BRG_6806_30x42x7" uid="COTS_BRG_6806_30x42x7*:*Default" version="159">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="COTS_BRG_6806_30x42x7.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.035373906022820228</Mass>
+<CenterOfMass>0 0.0035000000000000009 0</CenterOfMass>
+<Inertia>6.0274629993496692e-06 1.1784018135441172e-05 6.0274629993496675e-06 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="COTS_BRG_6806_30x42x7_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="1" g="0.94901960784313721" b="0.90980392156862744" a="1"/>
+<Diffuse r="1" g="0.94901960784313721" b="0.90980392156862744" a="1"/>
+<Specular r="0.5" g="0.47450980392156861" b="0.45490196078431372" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="COTS_BRG_6807_35x47x7" uid="COTS_BRG_6807_35x47x7*:*Default" version="181">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="COTS_BRG_6807_35x47x7.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.040286948525989671</Mass>
+<CenterOfMass>0 0.0035000000000000001 0</CenterOfMass>
+<Inertia>8.8034200359614809e-06 1.7298306116545608e-05 8.8034200359614809e-06 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="COTS_BRG_6807_35x47x7_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="1" g="0.94901960784313721" b="0.90980392156862744" a="1"/>
+<Diffuse r="1" g="0.94901960784313721" b="0.90980392156862744" a="1"/>
+<Specular r="0.5" g="0.47450980392156861" b="0.45490196078431372" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="COTS_FST_Bolt_M4x50" uid="COTS_FST_Bolt_M4x50*:*Default" version="119">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="COTS_FST_Bolt_M4x50.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.0045518630701926509</Mass>
+<CenterOfMass>3.059765778161301e-13 3.059805124348287e-13 -0.022267209880957387</CenterOfMass>
+<Inertia>9.8815330291073886e-07 9.8815330291147916e-07 1.0069202284748579e-08 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="COTS_FST_Bolt_M4x50_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.26666666666666666" g="0.26666666666666666" b="0.26666666666666666" a="1"/>
+<Diffuse r="0.26666666666666666" g="0.26666666666666666" b="0.26666666666666666" a="1"/>
+<Specular r="0.13333333333333333" g="0.13333333333333333" b="0.13333333333333333" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="COTS_FST_Bolt_M4x60" uid="COTS_FST_Bolt_M4x60*:*Default" version="135">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="COTS_FST_Bolt_M4x60.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.0054440753836885953</Mass>
+<CenterOfMass>3.5223031063004769e-13 3.5223435828770708e-13 -0.027264126220527121</CenterOfMass>
+<Inertia>1.6899911836810183e-06 1.6899911836820375e-06 1.1853626906799191e-08 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="COTS_FST_Bolt_M4x60_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.26666666666666666" g="0.26666666666666666" b="0.26666666666666666" a="1"/>
+<Diffuse r="0.26666666666666666" g="0.26666666666666666" b="0.26666666666666666" a="1"/>
+<Specular r="0.13333333333333333" g="0.13333333333333333" b="0.13333333333333333" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="COTS_FST_Bolt_M8x45" uid="COTS_FST_Bolt_M8x45*:*Default" version="119">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="COTS_FST_Bolt_M8x45.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.021519844780312124</Mass>
+<CenterOfMass>-0.0037963675121564897 0 0</CenterOfMass>
+<Inertia>2.5648263280047493e-07 5.4124271052545169e-06 5.4124270874559694e-06 -6.7362763639496433e-15 0 8.6138813645979087e-16</Inertia>
+</MassProperties>
+<GeometryFile name="COTS_FST_Bolt_M8x45_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.26666666666666666" g="0.26666666666666666" b="0.26666666666666666" a="1"/>
+<Diffuse r="0.26666666666666666" g="0.26666666666666666" b="0.26666666666666666" a="1"/>
+<Specular r="0.13333333333333333" g="0.13333333333333333" b="0.13333333333333333" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="COTS_FST_Lock_Nut_M4" uid="COTS_FST_Lock_Nut_M4*:*Default" version="137">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="COTS_FST_Lock_Nut_M4.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.00098099168001351735</Mass>
+<CenterOfMass>-3.3315497481882235e-15 0.0023397968828285038 -1.9240953539744535e-15</CenterOfMass>
+<Inertia>6.0822697265540621e-09 8.5172461186729275e-09 6.0822701736831243e-09 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="COTS_FST_Lock_Nut_M4_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.26666666666666666" g="0.26666666666666666" b="0.26666666666666666" a="1"/>
+<Diffuse r="0.26666666666666666" g="0.26666666666666666" b="0.26666666666666666" a="1"/>
+<Specular r="0.13333333333333333" g="0.13333333333333333" b="0.13333333333333333" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="COTS_FST_Lock_Nut_M8" uid="COTS_FST_Lock_Nut_M8*:*Default" version="119">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="COTS_FST_Lock_Nut_M8.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.0050941776495331036</Mass>
+<CenterOfMass>-5.474346617531098e-16 0.0037777881382943493 -9.5919107689704749e-16</CenterOfMass>
+<Inertia>1.0357005872082347e-07 1.5800750172430244e-07 1.0357004903179162e-07 0 -8.3909476475757981e-15 0</Inertia>
+</MassProperties>
+<GeometryFile name="COTS_FST_Lock_Nut_M8_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.26666666666666666" g="0.26666666666666666" b="0.26666666666666666" a="1"/>
+<Diffuse r="0.26666666666666666" g="0.26666666666666666" b="0.26666666666666666" a="1"/>
+<Specular r="0.13333333333333333" g="0.13333333333333333" b="0.13333333333333333" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="COTS_FST_Washer_M8" uid="COTS_FST_Washer_M8*:*Default" version="109">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="COTS_FST_Washer_M8.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.00095793443193259995</Mass>
+<CenterOfMass>0 0.00059999999999999995 0</CenterOfMass>
+<Inertia>1.5681386650736659e-08 3.1132869037809505e-08 1.5681386650736665e-08 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="COTS_FST_Washer_M8_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="1" g="0.94901960784313721" b="0.90980392156862744" a="1"/>
+<Diffuse r="1" g="0.94901960784313721" b="0.90980392156862744" a="1"/>
+<Specular r="0.5" g="0.47450980392156861" b="0.45490196078431372" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="COTS_LIN_LM10UU_10x19x29" uid="COTS_LIN_LM10UU_10x19x29*:*Default" version="127">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="COTS_LIN_LM10UU_10x19x29.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.044778260253597088</Mass>
+<CenterOfMass>0 0.014501158980638224 0</CenterOfMass>
+<Inertia>4.2976623446119086e-06 2.5840188432112856e-06 4.2976623446119078e-06 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="COTS_LIN_LM10UU_10x19x29_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="1" g="0.94901960784313721" b="0.90980392156862744" a="1"/>
+<Diffuse r="1" g="0.94901960784313721" b="0.90980392156862744" a="1"/>
+<Specular r="0.5" g="0.47450980392156861" b="0.45490196078431372" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="COTS_LIN_Lead_Screw_D8_L380" uid="COTS_LIN_Lead_Screw_D8_L380*:*Default" version="125">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="COTS_LIN_Lead_Screw_D8_L380.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.18578122316268592</Mass>
+<CenterOfMass>0 0.24000000000000002 0</CenterOfMass>
+<Inertia>0.0035677426096162204 1.4862497853014867e-06 0.0035677426096162204 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="COTS_LIN_Lead_Screw_D8_L380_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="1" g="0.94901960784313721" b="0.90980392156862744" a="1"/>
+<Diffuse r="1" g="0.94901960784313721" b="0.90980392156862744" a="1"/>
+<Specular r="0.5" g="0.47450980392156861" b="0.45490196078431372" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="COTS_LIN_Lead_Screw_Nut_D8" uid="COTS_LIN_Lead_Screw_Nut_D8*:*Default" version="121">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="COTS_LIN_Lead_Screw_Nut_D8.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.010912590688416027</Mass>
+<CenterOfMass>0 0.0003354216773993331 0</CenterOfMass>
+<Inertia>4.2740855517246643e-07 6.1620742377522875e-07 4.2740855517246643e-07 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="COTS_LIN_Lead_Screw_Nut_D8_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="1" g="0.94901960784313721" b="0.90980392156862744" a="1"/>
+<Diffuse r="1" g="0.94901960784313721" b="0.90980392156862744" a="1"/>
+<Specular r="0.5" g="0.47450980392156861" b="0.45490196078431372" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="COTS_LIN_Rod_Clamp_D10" uid="COTS_LIN_Rod_Clamp_D10*:*Default" version="233">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="COTS_LIN_Rod_Clamp_D10.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.0069912184643550227</Mass>
+<CenterOfMass>0 0.0070000000000000001 -0.00095136403936202103</CenterOfMass>
+<Inertia>4.536311056907613e-07 1.0495129817236277e-06 8.2906381985935524e-07 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="COTS_LIN_Rod_Clamp_D10_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Diffuse r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Specular r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="COTS_LIN_Rod_D10_L400" uid="COTS_LIN_Rod_D10_L400*:*Default" version="115">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="COTS_LIN_Rod_D10_L400.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.30237829290801771</Mass>
+<CenterOfMass>0 0.25 0</CenterOfMass>
+<Inertia>0.0063014376332477104 3.7797286613502224e-06 0.0063014376332477104 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="COTS_LIN_Rod_D10_L400_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="1" g="0.94901960784313721" b="0.90980392156862744" a="1"/>
+<Diffuse r="1" g="0.94901960784313721" b="0.90980392156862744" a="1"/>
+<Specular r="0.5" g="0.47450980392156861" b="0.45490196078431372" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="COTS_LIN_Rod_D6_L125" uid="COTS_LIN_Rod_D6_L125*:*Default" version="109">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="COTS_LIN_Rod_D6_L125.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.027214046361721592</Mass>
+<CenterOfMass>0 0.0625 0</CenterOfMass>
+<Inertia>3.549618780447221e-05 1.2246320862774722e-07 3.549618780447221e-05 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="COTS_LIN_Rod_D6_L125_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="1" g="0.94901960784313721" b="0.90980392156862744" a="1"/>
+<Diffuse r="1" g="0.94901960784313721" b="0.90980392156862744" a="1"/>
+<Specular r="0.5" g="0.47450980392156861" b="0.45490196078431372" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="COTS_MOT_NEMA17_20mm_Shaft" uid="COTS_MOT_NEMA17_20mm_Shaft*:*Default" version="137">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="COTS_MOT_NEMA17_20mm_Shaft.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.49840859332609355</Mass>
+<CenterOfMass>0.0084613756492745128 0.037229085012052104 0.041439290418027117</CenterOfMass>
+<Inertia>0.00013614939347779441 0.00013614946716268862 0.00013022010301840472 0 0 -4.6288566994659396e-12</Inertia>
+</MassProperties>
+<GeometryFile name="COTS_MOT_NEMA17_20mm_Shaft_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="1" g="0.94901960784313721" b="0.90980392156862744" a="1"/>
+<Diffuse r="1" g="0.94901960784313721" b="0.90980392156862744" a="1"/>
+<Specular r="0.5" g="0.47450980392156861" b="0.45490196078431372" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="COTS_MOT_NEMA17_L24_20mm_Shaft" uid="COTS_MOT_NEMA17_L24_20mm_Shaft*:*Default" version="191">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="COTS_MOT_NEMA17_L24_20mm_Shaft.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.17606687543695781</Mass>
+<CenterOfMass>4.9185602545246228e-10 0.013103828482164322 1.7407607073238493e-06</CenterOfMass>
+<Inertia>3.1366550145791144e-05 4.6894992146123228e-05 3.1367163661611837e-05 -7.2766797355636983e-09 -1.7465994080539277e-14 9.749824519955136e-13</Inertia>
+</MassProperties>
+<GeometryFile name="COTS_MOT_NEMA17_L24_20mm_Shaft_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="1" g="0.94901960784313721" b="0.90980392156862744" a="1"/>
+<Diffuse r="1" g="0.94901960784313721" b="0.90980392156862744" a="1"/>
+<Specular r="0.5" g="0.47450980392156861" b="0.45490196078431372" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="COTS_PUL_GT2_Metal_Drive_Pulley" uid="COTS_PUL_GT2_Metal_Drive_Pulley*:*Default" version="189">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="COTS_PUL_GT2_Metal_Drive_Pulley.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.013928551046180692</Mass>
+<CenterOfMass>0 -0.00013971594259957101 -1.8906489205295097e-05</CenterOfMass>
+<Inertia>4.6795789047861304e-07 3.6681874448659189e-07 4.6743618931348028e-07 1.9479679632422104e-10 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="COTS_PUL_GT2_Metal_Drive_Pulley_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="1" g="0.94901960784313721" b="0.90980392156862744" a="1"/>
+<Diffuse r="1" g="0.94901960784313721" b="0.90980392156862744" a="1"/>
+<Specular r="0.5" g="0.47450980392156861" b="0.45490196078431372" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="COTS_SRV_MG996R" uid="COTS_SRV_MG996R*:*Default" version="144">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="COTS_SRV_MG996R.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.033824508492852692</Mass>
+<CenterOfMass>-0.00027979153529141573 0.019798463783255199 -1.6498483594104588e-09</CenterOfMass>
+<Inertia>5.4429435151588665e-06 6.0363175524212043e-06 9.1862918861463665e-06 8.4133959222554248e-13 2.4616648031777218e-13 8.9507421692200381e-08</Inertia>
+</MassProperties>
+<GeometryFile name="COTS_SRV_MG996R_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="1" g="1" b="1" a="1"/>
+<Diffuse r="1" g="1" b="1" a="1"/>
+<Specular r="1" g="1" b="1" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="COTS_SRV_MG996R_Horn" uid="COTS_SRV_MG996R_Horn*:*Default" version="145">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="COTS_SRV_MG996R_Horn.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.00054247504052616321</Mass>
+<CenterOfMass>0 0.0012500000000000002 0</CenterOfMass>
+<Inertia>3.9084698240218959e-09 3.3656730110866146e-08 3.0313338454058996e-08 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="COTS_SRV_MG996R_Horn_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="1" g="1" b="1" a="1"/>
+<Diffuse r="1" g="1" b="1" a="1"/>
+<Specular r="1" g="1" b="1" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="COTS_SW_Micro_Limit_Switch" uid="COTS_SW_Micro_Limit_Switch*:*Default" version="120">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="COTS_SW_Micro_Limit_Switch.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.0095888984756533676</Mass>
+<CenterOfMass>0.00046822127519235946 0.00095640099651415119 0.0030000000000000009</CenterOfMass>
+<Inertia>2.0179737325532746e-07 3.793062266963542e-07 5.2712892703027498e-07 0 0 -5.6900513063782661e-08</Inertia>
+</MassProperties>
+<GeometryFile name="COTS_SW_Micro_Limit_Switch_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="1" g="0.94901960784313721" b="0.90980392156862744" a="1"/>
+<Diffuse r="1" g="0.94901960784313721" b="0.90980392156862744" a="1"/>
+<Specular r="0.5" g="0.47450980392156861" b="0.45490196078431372" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="SR_10_001_Base" uid="SR_10_001_Base*:*Default" version="944">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="SR_10_001_Base.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.33116823072309137</Mass>
+<CenterOfMass>-0.0058999762722733154 -0.005024716712068486 -0.00025023945813250733</CenterOfMass>
+<Inertia>0.00076600620630016853 0.0021891184175326104 0.0015273706526990956 -3.8406560664770261e-06 -3.7985924538052729e-06 -8.7596832082838774e-06</Inertia>
+</MassProperties>
+<GeometryFile name="SR_10_001_Base_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Diffuse r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Specular r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="SR_10_002_J1_Coupler" uid="SR_10_002_J1_Coupler*:*Default" version="285">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="SR_10_002_J1_Coupler.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.080997853069855741</Mass>
+<CenterOfMass>-3.7588801499445298e-05 0.0011156410749205788 -0.00014028331699156369</CenterOfMass>
+<Inertia>6.5472129715694308e-05 0.00012494590878443708 6.5092042423428031e-05 -8.3693183129895397e-08 -1.0972175025275536e-07 -2.2425520831644593e-08</Inertia>
+</MassProperties>
+<GeometryFile name="SR_10_002_J1_Coupler_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Diffuse r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Specular r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="SR_10_003_Base_Cover" uid="SR_10_003_Base_Cover*:*Default" version="118">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="SR_10_003_Base_Cover.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.044730137573480606</Mass>
+<CenterOfMass>-0.00012672210264799512 0.0049063474830990028 0</CenterOfMass>
+<Inertia>5.4640106858200293e-05 0.00010582601012792072 5.445233475586839e-05 0 0 -2.0725263780363745e-08</Inertia>
+</MassProperties>
+<GeometryFile name="SR_10_003_Base_Cover_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Diffuse r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Specular r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="SR_10_004_GT2_J1_Idler_Pulley_80T" uid="SR_10_004_GT2_J1_Idler_Pulley_80T*:*Default" version="392">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="SR_10_004_GT2_J1_Idler_Pulley_80T.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.017305393913732408</Mass>
+<CenterOfMass>0 0.0039339404967300221 0</CenterOfMass>
+<Inertia>2.9184447644935645e-06 5.4341577178250493e-06 2.9184447644935577e-06 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="SR_10_004_GT2_J1_Idler_Pulley_80T_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Diffuse r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Specular r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="SR_10_005_GT2_J1_Driven_Pulley_110T" uid="SR_10_005_GT2_J1_Driven_Pulley_110T*:*Default" version="314">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="SR_10_005_GT2_J1_Driven_Pulley_110T.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.033750159747911283</Mass>
+<CenterOfMass>0 0.0011179573721085748 0</CenterOfMass>
+<Inertia>9.9780331649773901e-06 1.7566528232912771e-05 9.9780331649773816e-06 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="SR_10_005_GT2_J1_Driven_Pulley_110T_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Diffuse r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Specular r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="SR_20_001_Z_Bottom_Plate" uid="SR_20_001_Z_Bottom_Plate*:*Default" version="147">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="SR_20_001_Z_Bottom_Plate.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.060317652728869985</Mass>
+<CenterOfMass>0 0.0049776558483013269 -0.0011016295332253727</CenterOfMass>
+<Inertia>5.8493145492618133e-05 0.00011824343811880698 6.0759120601240039e-05 4.5960361487609659e-08 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="SR_20_001_Z_Bottom_Plate_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Diffuse r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Specular r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="SR_20_002_Z_Top_Plate" uid="SR_20_002_Z_Top_Plate*:*Default" version="231">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="SR_20_002_Z_Top_Plate.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.10744530357727919</Mass>
+<CenterOfMass>0.00015489942438149203 0.0035520146288124015 -0.0025245752355417131</CenterOfMass>
+<Inertia>9.622634902399144e-05 0.00019271896779410482 9.8901672092642195e-05 -1.1628032781379645e-06 4.2399298880826082e-07 1.8575767682494212e-07</Inertia>
+</MassProperties>
+<GeometryFile name="SR_20_002_Z_Top_Plate_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Diffuse r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Specular r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="SR_20_003_Z_Mount_Platform" uid="SR_20_003_Z_Mount_Platform*:*Default" version="422">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="SR_20_003_Z_Mount_Platform.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.14731536699728606</Mass>
+<CenterOfMass>0 0.016520599438298797 0.0044193356675092882</CenterOfMass>
+<Inertia>0.00022023029977461962 0.00036704355795079711 0.0002028710278637401 -5.4891834121880264e-06 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="SR_20_003_Z_Mount_Platform_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Diffuse r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Specular r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="SR_20_004_Z_Top_Cover" uid="SR_20_004_Z_Top_Cover*:*Default" version="176">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="SR_20_004_Z_Top_Cover.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.048769284134358964</Mass>
+<CenterOfMass>0.00038959714017989394 0.0059092653705066778 -3.1746501236239537e-05</CenterOfMass>
+<Inertia>6.7439797377429617e-05 0.00011906539731113817 5.6175529475908928e-05 -7.2161671188833971e-09 -4.0858460340366527e-08 -7.7417028571104692e-08</Inertia>
+</MassProperties>
+<GeometryFile name="SR_20_004_Z_Top_Cover_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Diffuse r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Specular r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="SR_30_001_Arm_1" uid="SR_30_001_Arm_1*:*Default" version="592">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="SR_30_001_Arm_1.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.15257448149284764</Mass>
+<CenterOfMass>-0.072204714788863297 0.012027790537843324 -0.0001029464320932963</CenterOfMass>
+<Inertia>0.00013089779374390409 0.00067080365969454376 0.00058054073155721687 1.5082169207657291e-07 -8.9100373839665836e-07 -5.692546119600176e-07</Inertia>
+</MassProperties>
+<GeometryFile name="SR_30_001_Arm_1_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Diffuse r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Specular r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="SR_30_002_Arm_1_Cover" uid="SR_30_002_Arm_1_Cover*:*Default" version="135">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="SR_30_002_Arm_1_Cover.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.043414211448768877</Mass>
+<CenterOfMass>-0.067012136842966821 0.0017579044985580978 0</CenterOfMass>
+<Inertia>2.2128935335275044e-05 0.00016456192707028794 0.00014263676150701334 0 0 -1.1483145844039528e-07</Inertia>
+</MassProperties>
+<GeometryFile name="SR_30_002_Arm_1_Cover_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Diffuse r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Specular r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="SR_30_003_J2_Coupler" uid="SR_30_003_J2_Coupler*:*Default" version="181">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="SR_30_003_J2_Coupler.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.069627606111843085</Mass>
+<CenterOfMass>-0.00040470211278192502 0.0073735343341575204 0.00070096462126865652</CenterOfMass>
+<Inertia>3.0072527014618079e-05 5.4705864102059084e-05 2.889523788194533e-05 -9.1583700030797382e-08 1.0195622964938822e-06 5.2875873866150169e-08</Inertia>
+</MassProperties>
+<GeometryFile name="SR_30_003_J2_Coupler_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Diffuse r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Specular r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="SR_30_004_GT2_J2_Idler_Pulley_80T" uid="SR_30_004_GT2_J2_Idler_Pulley_80T*:*Default" version="403">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="SR_30_004_GT2_J2_Idler_Pulley_80T.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.017422723046706539</Mass>
+<CenterOfMass>0 0.0039943202654317347 0</CenterOfMass>
+<Inertia>2.931636528498104e-06 5.4399487958368409e-06 2.9316365284980977e-06 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="SR_30_004_GT2_J2_Idler_Pulley_80T_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Diffuse r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Specular r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="SR_30_005_GT2_J2_Driven_Pulley_92T" uid="SR_30_005_GT2_J2_Driven_Pulley_92T*:*Default" version="482">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="SR_30_005_GT2_J2_Driven_Pulley_92T.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.027450329821781604</Mass>
+<CenterOfMass>0 0.0014884350840553015 0</CenterOfMass>
+<Inertia>5.7728700841327645e-06 9.7610587639014566e-06 5.7728700841327586e-06 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="SR_30_005_GT2_J2_Driven_Pulley_92T_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Diffuse r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Specular r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="SR_40_001_Arm_2" uid="SR_40_001_Arm_2*:*Default" version="872">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="SR_40_001_Arm_2.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.13439321535934423</Mass>
+<CenterOfMass>-0.068940203042199166 0.0093761424903801467 3.711988045833585e-06</CenterOfMass>
+<Inertia>0.00010348479893121113 0.0006544302747902201 0.00057272348429260333 2.2141037753937673e-09 -6.4554274454355846e-09 2.126814982584975e-06</Inertia>
+</MassProperties>
+<GeometryFile name="SR_40_001_Arm_2_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Diffuse r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Specular r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="SR_40_002_Arm_2_Cover" uid="SR_40_002_Arm_2_Cover*:*Default" version="310">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="SR_40_002_Arm_2_Cover.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.071386897838144503</Mass>
+<CenterOfMass>-0.075035993495602304 0.0040031577998765715 1.1091448726128902e-07</CenterOfMass>
+<Inertia>3.7692462994506487e-05 0.0002827509169085896 0.00024581978798670425 2.5002958182826676e-14 3.529653362451749e-09 5.9215975493941878e-08</Inertia>
+</MassProperties>
+<GeometryFile name="SR_40_002_Arm_2_Cover_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Diffuse r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Specular r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="SR_40_003_J3_Coupler" uid="SR_40_003_J3_Coupler*:*Default" version="301">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="SR_40_003_J3_Coupler.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.051954903189505082</Mass>
+<CenterOfMass>-0.00076169882009232727 0.0064469524475671879 -5.1379562533918631e-16</CenterOfMass>
+<Inertia>1.8632001364491199e-05 3.4015277806012107e-05 1.8467163366670131e-05 0 0 4.6357883771630117e-08</Inertia>
+</MassProperties>
+<GeometryFile name="SR_40_003_J3_Coupler_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Diffuse r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Specular r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="SR_40_004_GT2_J3_Driven_Pulley_90T" uid="SR_40_004_GT2_J3_Driven_Pulley_90T*:*Default" version="398">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="SR_40_004_GT2_J3_Driven_Pulley_90T.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.027058771708988114</Mass>
+<CenterOfMass>0 0.0012257590187689682 0</CenterOfMass>
+<Inertia>5.5444588790510706e-06 9.2844026207284011e-06 5.5444588790510605e-06 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="SR_40_004_GT2_J3_Driven_Pulley_90T_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Diffuse r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Specular r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="SR_50_001_Gripper_To_J3_Connector" uid="SR_50_001_Gripper_To_J3_Connector*:*Default" version="123">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="SR_50_001_Gripper_To_J3_Connector.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.008043788094346787</Mass>
+<CenterOfMass>-2.5483013377272393e-05 0.0020943657562686327 0</CenterOfMass>
+<Inertia>4.7444304773169836e-06 5.2789261857370093e-06 5.5939453921447677e-07 0 0 2.4690623004957835e-10</Inertia>
+</MassProperties>
+<GeometryFile name="SR_50_001_Gripper_To_J3_Connector_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Diffuse r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Specular r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="SR_50_002_Servo_Holder" uid="SR_50_002_Servo_Holder*:*Default" version="140">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="SR_50_002_Servo_Holder.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.018191620314838095</Mass>
+<CenterOfMass>9.283621913670141e-05 0.006655198425706426 -0.0071653661687130369</CenterOfMass>
+<Inertia>1.1250692228311275e-05 1.2669124243833634e-05 2.1069459708363135e-06 -5.0374686843242851e-08 -2.8806276425825815e-08 5.6495567532679584e-09</Inertia>
+</MassProperties>
+<GeometryFile name="SR_50_002_Servo_Holder_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Diffuse r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Specular r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="SR_50_003_Gripper_Cover" uid="SR_50_003_Gripper_Cover*:*Default" version="184">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="SR_50_003_Gripper_Cover.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.011603111162418396</Mass>
+<CenterOfMass>0 0.0043199718807024595 -0.00095404507035653152</CenterOfMass>
+<Inertia>7.1157179044566635e-06 7.9615409040740172e-06 1.0622372842517336e-06 2.8949923084043575e-08 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="SR_50_003_Gripper_Cover_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Diffuse r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Specular r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="SR_50_004_Gripper_Slider" uid="SR_50_004_Gripper_Slider*:*Default" version="137">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="SR_50_004_Gripper_Slider.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.012796008816387478</Mass>
+<CenterOfMass>0 0.0083975571531513457 0</CenterOfMass>
+<Inertia>3.9185707196192372e-06 3.9385117138446614e-06 6.8718624420034662e-07 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="SR_50_004_Gripper_Slider_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Diffuse r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Specular r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="SR_50_005_Gripper_Hand_Left" uid="SR_50_005_Gripper_Hand_Left*:*Default" version="116">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="SR_50_005_Gripper_Hand_Left.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.011245957252487108</Mass>
+<CenterOfMass>-0.012381708489296941 0.0020000000000000005 0.04081416896468304</CenterOfMass>
+<Inertia>9.0516940135346992e-06 9.5415221628539377e-06 5.1981736865920486e-07 0 -9.4586640553812365e-08 0</Inertia>
+</MassProperties>
+<GeometryFile name="SR_50_005_Gripper_Hand_Left_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Diffuse r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Specular r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="SR_50_006_Gripper_Hand_Right" uid="SR_50_006_Gripper_Hand_Right*:*Default" version="176">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="SR_50_006_Gripper_Hand_Right.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.0079900712414847936</Mass>
+<CenterOfMass>0.012381708489296948 0.002 0.040814168964683026</CenterOfMass>
+<Inertia>6.4310826015516751e-06 6.7790976011889723e-06 3.693218562812577e-07 0 6.7202282522504846e-08 0</Inertia>
+</MassProperties>
+<GeometryFile name="SR_50_006_Gripper_Hand_Right_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Diffuse r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Specular r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="SR_50_007_Gripper_Link_1" uid="SR_50_007_Gripper_Link_1*:*Default" version="149">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="SR_50_007_Gripper_Link_1.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.0010701810021706475</Mass>
+<CenterOfMass>-0.0135 0.0017500000000000003 0</CenterOfMass>
+<Inertia>5.7900251852915796e-09 9.3133521424751899e-08 8.9528449118892053e-08 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="SR_50_007_Gripper_Link_1_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Diffuse r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Specular r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="SR_50_008_Gripper_Link_2" uid="SR_50_008_Gripper_Link_2*:*Default" version="120">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="SR_50_008_Gripper_Link_2.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.0010920385548007997</Mass>
+<CenterOfMass>-0.013521513992442597 0.0024480606276642719 0</CenterOfMass>
+<Inertia>6.5347293817622946e-09 9.3260620383596435e-08 9.0211403019482783e-08 0 0 6.211011668255899e-09</Inertia>
+</MassProperties>
+<GeometryFile name="SR_50_008_Gripper_Link_2_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Diffuse r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Specular r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="SR_50_009_Gripper_End" uid="SR_50_009_Gripper_End*:*Default" version="121">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="SR_50_009_Gripper_End.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.0091981892167028127</Mass>
+<CenterOfMass>0 0.016679106156501033 0</CenterOfMass>
+<Inertia>1.0535507947144587e-06 6.5697429929423952e-07 1.1199298589545815e-06 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="SR_50_009_Gripper_End_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Diffuse r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Specular r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="SR_50_010_Wide_Gripper_End" uid="SR_50_010_Wide_Gripper_End*:*Default" version="325">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="SR_50_010_Wide_Gripper_End.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.017596295104054811</Mass>
+<CenterOfMass>-0.0037502906344456495 -0.0012797548292614517 0.026276677845186003</CenterOfMass>
+<Inertia>1.1515727846912153e-05 1.184814187231095e-05 1.3705132625226472e-06 7.1934403505603198e-07 1.5322891463471712e-06 -1.1430022257761973e-07</Inertia>
+</MassProperties>
+<GeometryFile name="SR_50_010_Wide_Gripper_End_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Diffuse r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Specular r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="SR_50_011_Wide_Gripper_End_Left" uid="SR_50_011_Wide_Gripper_End_Left*:*Default" version="133">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="SR_50_011_Wide_Gripper_End_Left.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.017596281849237772</Mass>
+<CenterOfMass>0.0037502683118491717 -0.0012797422836073027 0.026276639159784978</CenterOfMass>
+<Inertia>1.1515691178539476e-05 1.1848106114317449e-05 1.3705112701120128e-06 7.193339787089444e-07 -1.5322716720700586e-06 1.142993341831411e-07</Inertia>
+</MassProperties>
+<GeometryFile name="SR_50_011_Wide_Gripper_End_Left_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Diffuse r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Specular r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="SR_60_001_Arduino_UNO_Case_P1" uid="SR_60_001_Arduino_UNO_Case_P1*:*Default" version="791">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="SR_60_001_Arduino_UNO_Case_P1.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.064684675131969252</Mass>
+<CenterOfMass>0.0027954772508290882 0.010611020188019219 0.045020663609877762</CenterOfMass>
+<Inertia>5.7418126576246539e-05 9.8645321482087955e-05 6.5942126263379363e-05 7.6621978680760362e-08 1.0590279222093297e-07 -2.2594805783257348e-06</Inertia>
+</MassProperties>
+<GeometryFile name="SR_60_001_Arduino_UNO_Case_P1_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Diffuse r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Specular r="0.44705882352941173" g="0.44705882352941173" b="0.44705882352941173" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="SR_60_002_Arduino_UNO_Case_P2" uid="SR_60_002_Arduino_UNO_Case_P2*:*Default" version="566">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="SR_60_002_Arduino_UNO_Case_P2.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.033688157103748138</Mass>
+<CenterOfMass>0.00081716176513825024 -0.0068593090903391512 0.046579833273501743</CenterOfMass>
+<Inertia>4.3042432604484189e-05 5.2550924663263041e-05 1.733607592027879e-05 9.797343365218813e-07 2.274119222788035e-07 6.1549033922914907e-07</Inertia>
+</MassProperties>
+<GeometryFile name="SR_60_002_Arduino_UNO_Case_P2_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Diffuse r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Specular r="0.44705882352941173" g="0.44705882352941173" b="0.44705882352941173" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+</Parts>
+</SimscapeMultibodyImportXML>
