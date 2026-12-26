@@ -1,0 +1,6 @@
+﻿joint,shaft_Z_in_parent,stages,local_motor_rev_per_positive_output_rev,linear_lead_mm_rev,remarks
+J1,-Z,20/80 * 22/110,-20,,uncrossed belts
+PZ,-Z,1:1 assumed,,4,+4 mm/local turn if right-hand nut and fixed screw axially. Reverse for LH. 2 mm axial gap in CAD
+J2,-Z,20/80 * 23/92,-16,,uncrossed belts
+J3,+Z,20/90,4.5,,uncrossed belt
+Jaw,+X,"crank 13.5 mm, links 27 mm",,,mechanism in B40

@@ -1,1 +1,0 @@
-[RBT, INFO] = importrobot('SCARA_Robot');
