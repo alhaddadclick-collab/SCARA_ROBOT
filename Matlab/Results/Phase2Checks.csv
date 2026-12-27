@@ -1,0 +1,14 @@
+ID,Check,Status
+1,Switch frames inside original part paths,PASS
+2,One MATLAB Function for shaft mapping,PASS
+3,J1 geometric approach and release,PASS
+4,PZ geometric approach and release,PASS
+5,J2 geometric approach and release,PASS
+6,J3 geometric approach and release,PASS
+7,Five-sample contact confirmation,PASS
+8,Four active drive interfaces,PASS
+9,Forward and reverse STEP and DIR,PASS
+10,Phase A and B currents,PASS
+11,Transmission under electrical actuation,PASS
+12,Time step refinement to 50 us,PASS
+13,Motion restored and no false contacts,PASS
