@@ -1,0 +1,8 @@
+# Regenerated Simulink output
+slprj/
+*.slxc
+*.asv
+*.slx.autosave
+*.m~
+~$*
+*.sldd.bak

@@ -1,0 +1,23 @@
+ID,Check,Status
+1,Relative import and STEP resolution,PASS
+2,4 independent coordinates,PASS
+3,Gravity,PASS
+4,Mass COM and inertia,PASS
+5,J1 isolated,PASS
+6,PZ isolated,PASS
+7,J2 isolated,PASS
+8,J3 isolated,PASS
+9,J1 20:1,PASS
+10,J2 16:1,PASS
+11,J3 4.5:1,PASS
+12,Screw 4 mm per turn,PASS
+13,Local signs and countershafts,PASS
+14,FK analytic tree and sensor,PASS
+15,IK replay,PASS
+16,TCP orientation,PASS
+17,Unreachable and tilted targets,PASS
+18,Singular posture,PASS
+19,IK branches and continuity,PASS
+20,Switch bounce and release,PASS
+21,Proxy obstacle detection,PASS
+22,Load and solver convergence,PASS
