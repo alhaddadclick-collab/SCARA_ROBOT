@@ -1,0 +1,5 @@
+﻿frame,variable,approach,first_geometric_touch,unit,target,requires_calibration
+SMLINK_LS_J1,q1,negative,-81.99657,deg,SR_10_002,1
+SMLINK_LS_Z_High,delta_z,positive,175.244468,mm,B20 NEMA upper face,1
+SMLINK_LS_J2,q2,negative,-147.62095,deg,SR_30_003,1
+SMLINK_LS_J3,q3,negative,-158.97796,deg,SR_40_003,1

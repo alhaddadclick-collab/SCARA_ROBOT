@@ -1,0 +1,121 @@
+{
+  "release": "2024a",
+  "importMassKg": 6.128779021,
+  "solidInstances": 106,
+  "paths": 130,
+  "belts": [
+    {
+      "Stage": "J1a",
+      "DriveTeeth": 20,
+      "DrivenTeeth": 80,
+      "PitchDrive_mm": 12.732395447351628,
+      "PitchDriven_mm": 50.929581789406512,
+      "Center_mm": 46,
+      "ZDrive_mm": -32.8,
+      "ZDriven_mm": -32.8,
+      "DeltaZ_mm": 0,
+      "Fleet_deg": 0,
+      "Path_mm": 200.04978256970517
+    },
+    {
+      "Stage": "J1b",
+      "DriveTeeth": 22,
+      "DrivenTeeth": 110,
+      "PitchDrive_mm": 14.00563499208679,
+      "PitchDriven_mm": 70.028174960433944,
+      "Center_mm": 79,
+      "ZDrive_mm": -23.4,
+      "ZDriven_mm": -24.7,
+      "DeltaZ_mm": -1.3000000000000007,
+      "Fleet_deg": 1.0082524735207925,
+      "Path_mm": 300.0631358510114
+    },
+    {
+      "Stage": "J2a",
+      "DriveTeeth": 20,
+      "DrivenTeeth": 80,
+      "PitchDrive_mm": 12.732395447351628,
+      "PitchDriven_mm": 50.929581789406512,
+      "Center_mm": 148,
+      "ZDrive_mm": 21.5,
+      "ZDriven_mm": 31.299999999999997,
+      "DeltaZ_mm": 9.7999999999999972,
+      "Fleet_deg": 3.820227649800426,
+      "Path_mm": 399.12166922470641
+    },
+    {
+      "Stage": "J2b",
+      "DriveTeeth": 23,
+      "DrivenTeeth": 92,
+      "PitchDrive_mm": 14.642254764454371,
+      "PitchDriven_mm": 58.569019057817485,
+      "Center_mm": 90,
+      "ZDrive_mm": 21.9,
+      "ZDriven_mm": 21.7,
+      "DeltaZ_mm": -0.19999999999999929,
+      "Fleet_deg": 0.13129328214883446,
+      "Path_mm": 300.38743762199556
+    },
+    {
+      "Stage": "J3",
+      "DriveTeeth": 20,
+      "DrivenTeeth": 90,
+      "PitchDrive_mm": 12.732395447351628,
+      "PitchDriven_mm": 57.295779513082323,
+      "Center_mm": 142.5,
+      "ZDrive_mm": -34.5,
+      "ZDriven_mm": -36.3,
+      "DeltaZ_mm": -1.7999999999999972,
+      "Fleet_deg": 0.73270925547401256,
+      "Path_mm": 398.51419686545825
+    }
+  ],
+  "geometry": {
+    "pairs": 33,
+    "regions": 39,
+    "inner": 0.0915,
+    "outer": 0.36450000000000005
+  },
+  "motion": {
+    "xyz": 3.8157607864707012E-16,
+    "yaw": 9.9920072216264089E-16,
+    "ratio": [
+      4.2283421208821892E-10,
+      7.1054273576010019E-14,
+      2.3420432206013725E-10,
+      3.3615998873415265E-11
+    ],
+    "mid": [
+      7.7878925530683318E-11,
+      5.4459547982332879E-11
+    ],
+    "tracking": 2.56118459773802E-11,
+    "samples": 6386,
+    "tree": 2.4980018054066022E-16
+  },
+  "switches": {
+    "confirmSamples": 5,
+    "count": 4
+  },
+  "dynamics": {
+    "hold": 3.0901449198609829E-12,
+    "drop": -0.019440074125465279,
+    "pulse": [
+      0.0023347494241155058,
+      0.0006471903719838109,
+      -0.004859007176343624,
+      0.0045934487238507129
+    ],
+    "solver": 1.1688494965314544E-8
+  },
+  "ik": {
+    "joint": 8.3786002136321258E-8,
+    "continuity": 0.0066666787344906719,
+    "residual": 2.9826604894653748E-8,
+    "iterations": 22,
+    "direct": 5.6190944119904884E-9,
+    "endPosition": 2.2854354615308197E-9,
+    "endHeading": 9.4725013596863583E-10,
+    "unreachable": 0.25557579760848287
+  }
+}

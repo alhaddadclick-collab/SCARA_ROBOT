@@ -1,0 +1,5 @@
+﻿i,joint,type,theta_rad,d_mm,a_mm,alpha_rad
+1,J1,R,q1,45,0,0
+2,PZ,P,0,226.206270155 + delta_z_mm,228,0
+3,J2,R,q2,-58,136.5,0
+4,J3,R,q3,-119.5,0,0
