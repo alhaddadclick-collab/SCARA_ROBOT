@@ -1,7 +1,8 @@
 function r=testSwitches
 p=scaraParameters;load_system('SCARA_Robot');load_system('simulink');
 m='SwitchBench';new_system(m);clean=onCleanup(@()close_system(m,0)); %#ok<NASGU>
-set_param(m,'DataDictionary','SCARA_Data.sldd','Solver','FixedStepDiscrete','FixedStep','0.001','StopTime','.034','ReturnWorkspaceOutputs','on')
+assignin(get_param(m,'ModelWorkspace'),'SC_Ts',p.Ts)
+set_param(m,'Solver','FixedStepDiscrete','FixedStep','0.001','StopTime','.034','ReturnWorkspaceOutputs','on')
 u=put(m,'Sensors','built-in/Inport',[25 115 45 20],'PortDimensions','4','SampleTime','0.001');
 s=put(m,'Limit switches','SCARA_Robot/Limit switches',[155 70 125 110]);wire(u,'o1',s,'i1')
 logSignal(s,'o1','raw',[420 80]);logSignal(s,'o2','stable',[420 170])

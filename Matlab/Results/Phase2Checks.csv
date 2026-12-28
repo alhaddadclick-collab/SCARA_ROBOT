@@ -11,4 +11,5 @@ ID,Check,Status
 10,Phase A and B currents,PASS
 11,Transmission under electrical actuation,PASS
 12,Time step refinement to 50 us,PASS
-13,Motion restored and no false contacts,PASS
+13,Standalone model and 133 embedded assets,PASS
+14,Motion restored and no false contacts,PASS
