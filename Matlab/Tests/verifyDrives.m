@@ -1,8 +1,8 @@
-function R=runPhase2
+function R=verifyDrives
 % Verify the saved SCARA model without overwriting changes in the editor.
-home=fileparts(mfilename('fullpath'));m='SCARA_Robot';out=fullfile(home,'Results');
+home=fileparts(fileparts(mfilename('fullpath')));addpath(home);m='SCARA_Robot';out=fullfile(home,'Results');
 addpath(fullfile(home,'Tests'),fullfile(home,'Utilities'),fullfile(home,'Data'),fullfile(home,'Robotics'))
-opened=bdIsLoaded(m);if opened,assert(strcmp(get_param(m,'Dirty'),'off'),'Save pending edits in motion mode before testing.');end
+opened=bdIsLoaded(m);if opened,assert(strcmp(get_param(m,'Dirty'),'off'),'Save pending edits before testing.');end
 load_system(fullfile(home,[m '.slx']));clean=onCleanup(@()restore(m,home,opened)); %#ok<NASGU>
 set_param(m,'SimMechanicsOpenEditorOnUpdate','off')
 scaraDrive('motion');

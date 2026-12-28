@@ -1,11 +1,11 @@
-function R=runPhase1
+function R=verifyMechanics
 % Test the saved model in memory. Start with a clean copy to avoid losing edits.
-home=fileparts(mfilename('fullpath'));out=fullfile(home,'Results');m='SCARA_Robot';
+home=fileparts(fileparts(mfilename('fullpath')));addpath(home);out=fullfile(home,'Results');m='SCARA_Robot';
 addpath(fullfile(home,'Tests'),fullfile(home,'Utilities'),fullfile(home,'Data'),fullfile(home,'Robotics'))
 opened=bdIsLoaded(m);if opened,assert(strcmp(get_param(m,'Dirty'),'off'),'Save or discard edits before testing.');end
 load_system(fullfile(home,[m '.slx']));clean=onCleanup(@()finish(m,opened,home)); %#ok<NASGU>
 addpath(fullfile(home,'CAD'))
-set_param(m,'SimMechanicsOpenEditorOnUpdate','off');set_param(m,'SimulationCommand','update')
+set_param(m,'SimMechanicsOpenEditorOnUpdate','off');open_system([m '/Motion mode']);set_param(m,'SimulationCommand','update')
 s=[m '/Mechanical System'];p=scaraParameters;w=get_param(m,'ModelWorkspace');
 assert(strcmp(w.DataSource,'Model File'))
 assert(norm(str2num(get_param([s '/MechanismConfiguration'],'GravityVector'))-[0 0 -p.g])<1e-10) %#ok<ST2NM>

@@ -1,0 +1,11 @@
+cases,codes,result,state
+Contact in motion,1,1,9
+Rate,2,2,9
+Acceleration,3,3,9
+Stop and re-enable,10,10,9
+No contact,5,5,9
+Stuck closed,6,6,9
+No second edge,7,7,9
+Stuck after relatch,8,8,9
+Contact after park,9,9,9
+Two valid contacts,0,0,6
